@@ -1,0 +1,268 @@
+version: 1
+first_occurrence_style: "中文（English 或缩写）"
+notes: "候选统一译法；实际译写须结合上下文判断，技术标识符照原文。"
+terms:
+  computer architecture: 计算机体系结构
+  reduced instruction set computer: 精简指令集计算机
+  object-code compatibility: 目标代码兼容性
+  microprocessor: 微处理器
+  processor core: 处理器核心
+  domain-specific core: 领域专用核心
+  instruction set architecture: 指令集体系结构
+  general-purpose register architecture: 通用寄存器体系结构
+  register-memory ISA: 寄存器—存储器指令集体系结构
+  load-store ISA: 加载—存储指令集体系结构
+  memory addressing: 存储器寻址
+  addressing mode: 寻址方式
+  byte addressing: 按字节寻址
+  alignment: 对齐
+  immediate: 立即数
+  displacement: 位移量
+  PC-relative addressing: PC 相对寻址
+  field-programmable gate array: 现场可编程门阵列
+  system on a chip: 片上系统
+  caller saved: 调用者保存
+  callee saved: 被调用者保存
+  instruction encoding: 指令编码
+  microarchitecture: 微体系结构
+  organization: 组织结构
+  hardware implementation: 硬件实现
+  quantitative approach: 定量方法
+  performance: 性能
+  price-performance: 性价比
+  cost-performance: 性价比
+  learning curve: 学习曲线
+  yield: 成品率
+  wafer: 晶圆
+  die: 裸片
+  die yield: 裸片成品率
+  reticle limit: 光罩尺寸上限
+  shuttle run: 拼车流片
+  nonrecurring engineering: 一次性工程费用
+  capital expenses: 资本支出
+  operational expenses: 运营支出
+  socket: 插槽
+  compound annual growth rate: 复合年增长率
+  power density: 功率密度
+  feature size: 特征尺寸
+  die size: 芯片面积
+  areal density: 面密度
+  dynamic random-access memory: 动态随机存取存储器
+  flash memory: 闪存
+  solid-state drive: 固态硬盘
+  nonvolatile memory: 非易失性存储器
+  magnetic disk: 磁盘
+  bandwidth: 带宽
+  wire delay: 导线延迟
+  power budget: 功率预算
+  Dennard scaling: 登纳德缩放
+  Moore's Law: 摩尔定律
+  performance per watt: 每瓦性能
+  power: 功率
+  energy: 能量
+  energy efficiency: 能效
+  thermal design power: 热设计功耗
+  dynamic energy: 动态能量
+  dynamic power: 动态功率
+  static power: 静态功率
+  leakage current: 漏电流
+  power gating: 电源门控
+  dynamic voltage-frequency scaling: 动态电压频率缩放
+  overclocking: 超频
+  heterogeneous cores: 异构核心
+  dark silicon: 暗硅
+  race-to-halt: 尽快完成并休眠
+  carbon footprint: 碳足迹
+  embodied carbon: 隐含碳排放
+  operational emissions: 运行阶段排放
+  power usage effectiveness: 电能使用效率
+  throughput: 吞吐量
+  latency: 延迟
+  response time: 响应时间
+  speedup: 加速比
+  Amdahl's law: 阿姆达尔定律
+  geometric mean: 几何平均数
+  benchmark: 基准测试
+  workload: 工作负载
+  benchmark suite: 基准测试套件
+  wall-clock time: 挂钟时间
+  elapsed time: 流逝时间
+  CPU time: CPU 时间
+  reproducibility: 可复现性
+  transaction processing: 事务处理
+  instruction-level parallelism: 指令级并行
+  thread-level parallelism: 线程级并行
+  data-level parallelism: 数据级并行
+  request-level parallelism: 请求级并行
+  task-level parallelism: 任务级并行
+  single instruction stream single data stream: 单指令流、单数据流
+  single instruction stream multiple data streams: 单指令流、多数据流
+  multiple instruction streams single data stream: 多指令流、单数据流
+  multiple instruction streams multiple data streams: 多指令流、多数据流
+  pipeline: 流水线
+  pipelining: 流水线化
+  principle of locality: 局部性原则
+  temporal locality: 时间局部性
+  spatial locality: 空间局部性
+  instruction count: 指令数
+  instruction path length: 指令路径长度
+  clock cycle time: 时钟周期时间
+  cycles per instruction: 每条指令的周期数
+  instructions per clock: 每时钟周期指令数
+  pipeline hazard: 流水线冒险
+  data hazard: 数据冒险
+  structural hazard: 结构冒险
+  control hazard: 控制冒险
+  data dependence: 数据相关
+  name dependence: 名称相关
+  false dependence: 假相关
+  register renaming: 寄存器重命名
+  dynamic scheduling: 动态调度
+  static scheduling: 静态调度
+  branch prediction: 分支预测
+  speculative execution: 推测执行
+  out-of-order execution: 乱序执行
+  superscalar: 超标量
+  multiple issue: 多发射
+  commit: 提交
+  reorder buffer: 重排序缓冲区
+  reservation station: 保留站
+  memory hierarchy: 存储层次结构
+  inclusion property: 包含性
+  high bandwidth memory: 高带宽存储器
+  static random-access memory: 静态随机存取存储器
+  memory bank: 存储体
+  memory rank: 存储器排
+  row buffer: 行缓冲区
+  row access strobe: 行地址选通
+  column access strobe: 列地址选通
+  precharge: 预充电
+  refresh: 刷新
+  sense amplifier: 读出放大器
+  burst transfer: 突发传输
+  synchronous DRAM: 同步 DRAM
+  dual inline memory module: 双列直插式存储器模块
+  phase-change memory: 相变存储器
+  write leveling: 写入均衡
+  parity: 奇偶校验
+  error correcting code: 纠错码
+  hard error: 硬错误
+  soft error: 软错误
+  permanent fault: 永久性故障
+  transient fault: 瞬态故障
+  cache: 高速缓存
+  cache line: 缓存行
+  cache block: 缓存块
+  cache hit: 缓存命中
+  cache miss: 缓存缺失
+  miss rate: 缺失率
+  miss penalty: 缺失代价
+  hit time: 命中时间
+  associativity: 相联度
+  set associative: 组相联
+  direct mapped: 直接映射
+  fully associative: 全相联
+  compulsory miss: 强制性缺失
+  capacity miss: 容量缺失
+  conflict miss: 冲突缺失
+  coherency miss: 一致性缺失
+  write buffer: 写缓冲区
+  write merging: 写合并
+  last level cache: 末级缓存
+  high bandwidth memory: 高带宽存储器
+  nonuniform memory architecture: 非均匀存储器体系结构
+  alloy cache: 合金缓存
+  way-predicting cache: 预测路的缓存
+  nonblocking cache: 非阻塞缓存
+  miss status holding register: 缺失状态保持寄存器
+  critical word first: 关键字优先
+  early restart: 提前重启
+  hardware prefetching: 硬件预取
+  compiler-controlled prefetching: 编译器控制的预取
+  virtual index physical tag: 虚拟索引、物理标记
+  read-after-write hazard: 读后写冒险
+  replacement policy: 替换策略
+  write-through: 写直达
+  write-back: 写回
+  virtual memory: 虚拟内存
+  address translation: 地址转换
+  page table: 页表
+  translation lookaside buffer: 转换检测缓冲区
+  page fault: 缺页异常
+  cache coherence: 缓存一致性
+  memory consistency: 内存一致性
+  snooping: 监听
+  directory: 目录
+  synchronization: 同步
+  atomic operation: 原子操作
+  vector processor: 向量处理器
+  vectorization: 向量化
+  SIMD: 单指令多数据
+  GPU: 图形处理器
+  warp: 线程束
+  thread block: 线程块
+  domain-specific architecture: 领域专用体系结构
+  accelerator: 加速器
+  tensor processing unit: 张量处理单元
+  neural processing unit: 神经网络处理单元
+  warehouse-scale computer: 仓库规模计算机
+  embedded computer: 嵌入式计算机
+  Internet of Things: 物联网
+  personal mobile device: 个人移动设备
+  workstation: 工作站
+  minicomputer: 小型计算机
+  mainframe: 大型机
+  cluster: 集群
+  supercomputer: 超级计算机
+  managed programming language: 托管编程语言
+  just-in-time compiler: 即时编译器
+  trace-based compiling: 基于执行轨迹的编译
+  soft real-time: 软实时
+  real-time performance: 实时性能
+  total cost of ownership: 总拥有成本
+  scalability: 可扩展性
+  energy proportionality: 能耗比例性
+  dependability: 可依赖性
+  security: 安全性
+  row hammer: 行锤击
+  side channel: 侧信道
+  instruction speculation: 指令推测
+  hardware multithreading: 硬件多线程
+  fallacy: 谬误
+  pitfall: 陷阱
+  cloud computing: 云计算
+  virtualization: 虚拟化
+  hypervisor: 虚拟机监控器
+  chiplet: 小芯片
+  interconnection network: 互连网络
+  topology: 拓扑
+  routing: 路由
+  switching: 交换
+  deadlock: 死锁
+  floating point: 浮点
+  significand: 有效数字
+  exponent: 指数
+  rounding: 舍入
+  subnormal number: 次正规数
+  redundancy: 冗余
+  reliability: 可靠性
+  availability: 可用性
+  mean time to failure: 平均故障前时间
+  mean time to repair: 平均修复时间
+  mean time between failures: 平均故障间隔时间
+  annual failure rate: 年度故障率
+  service-level agreement: 服务级别协议
+  service-level objective: 服务级别目标
+  fault tolerance: 容错
+  RAID: 独立磁盘冗余阵列
+  strong scaling: 强扩展
+  weak scaling: 弱扩展
+  scaled speedup: 规模化加速比
+  power gating: 电源门控
+  dark silicon: 暗硅
+  active idle: 活动空闲状态
+  thermal design power: 热设计功率
+  stock keeping unit: 库存单位
+  symmetric multiprocessor: 对称多处理器
+  chip fabrication yield: 芯片制造成品率
+

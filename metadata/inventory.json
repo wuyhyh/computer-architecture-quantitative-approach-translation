@@ -1,0 +1,22 @@
+{
+  "physical_pages": 1563,
+  "groups": 23,
+  "bookmarked_sections": 201,
+  "opening_units": 20,
+  "work_units": 221,
+  "chapter_supplements": 22,
+  "empty_text_pages": [
+    1,
+    942,
+    970,
+    1092,
+    1128,
+    1174,
+    1298,
+    1376,
+    1377,
+    1562
+  ],
+  "exact_duplicate_text_pages_over_100_characters": [],
+  "sha256": "56f2f320172852617a08890b63d1af1f2a966eb2fe11ac78303b7b7cc83c8eec"
+}

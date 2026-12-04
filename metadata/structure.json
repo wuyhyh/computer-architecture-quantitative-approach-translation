@@ -1,0 +1,2051 @@
+{
+  "pdf": "Computer-Architecture-A-Quantitative-Approach.pdf",
+  "sha256": "56f2f320172852617a08890b63d1af1f2a966eb2fe11ac78303b7b7cc83c8eec",
+  "physical_pages": 1563,
+  "groups": [
+    {
+      "id": "front",
+      "title": "Front matter",
+      "bookmark_page": 1,
+      "start": 1,
+      "end": 16
+    },
+    {
+      "id": "1",
+      "title": "Fundamentals of Quantitative Design and Analysis",
+      "bookmark_page": 18,
+      "start": 17,
+      "end": 108
+    },
+    {
+      "id": "2",
+      "title": "Memory Hierarchy Design",
+      "bookmark_page": 110,
+      "start": 109,
+      "end": 190
+    },
+    {
+      "id": "3",
+      "title": "Instruction-Level Parallelism and Its Exploitation",
+      "bookmark_page": 192,
+      "start": 191,
+      "end": 302
+    },
+    {
+      "id": "4",
+      "title": "Data-Level Parallelism in Vector, SIMD, and GPU Architectures",
+      "bookmark_page": 304,
+      "start": 303,
+      "end": 394
+    },
+    {
+      "id": "5",
+      "title": "Thread-Level Parallelism",
+      "bookmark_page": 396,
+      "start": 395,
+      "end": 484
+    },
+    {
+      "id": "6",
+      "title": "Warehouse-Scale Architectures for Utility Computing",
+      "bookmark_page": 486,
+      "start": 485,
+      "end": 600
+    },
+    {
+      "id": "7",
+      "title": "Domain-Specific Architectures",
+      "bookmark_page": 602,
+      "start": 601,
+      "end": 666
+    },
+    {
+      "id": "A",
+      "title": "Instruction Set Principles",
+      "bookmark_page": 668,
+      "start": 667,
+      "end": 722
+    },
+    {
+      "id": "B",
+      "title": "Review of Memory Hierarchy",
+      "bookmark_page": 724,
+      "start": 723,
+      "end": 792
+    },
+    {
+      "id": "C",
+      "title": "Pipelining: Basic and Intermediate Concepts",
+      "bookmark_page": 794,
+      "start": 793,
+      "end": 872
+    },
+    {
+      "id": "D",
+      "title": "Storage Systems",
+      "bookmark_page": 874,
+      "start": 873,
+      "end": 942
+    },
+    {
+      "id": "E",
+      "title": "Embedded Systems",
+      "bookmark_page": 944,
+      "start": 943,
+      "end": 970
+    },
+    {
+      "id": "F",
+      "title": "Interconnection Networks",
+      "bookmark_page": 972,
+      "start": 971,
+      "end": 1092
+    },
+    {
+      "id": "G",
+      "title": "Vector Processors in More Depth",
+      "bookmark_page": 1094,
+      "start": 1093,
+      "end": 1128
+    },
+    {
+      "id": "H",
+      "title": "Hardware and Software for VLIW and EPIC",
+      "bookmark_page": 1130,
+      "start": 1129,
+      "end": 1174
+    },
+    {
+      "id": "I",
+      "title": "Large-Scale Multiprocessors and Scientific Applications",
+      "bookmark_page": 1176,
+      "start": 1175,
+      "end": 1222
+    },
+    {
+      "id": "J",
+      "title": "Computer Arithmetic",
+      "bookmark_page": 1224,
+      "start": 1223,
+      "end": 1298
+    },
+    {
+      "id": "K",
+      "title": "Survey of Instruction Set Architectures",
+      "bookmark_page": 1300,
+      "start": 1299,
+      "end": 1377
+    },
+    {
+      "id": "L",
+      "title": "Advanced Concepts on Address Translation",
+      "bookmark_page": 1378,
+      "start": 1378,
+      "end": 1378
+    },
+    {
+      "id": "M",
+      "title": "Historical Perspectives and References",
+      "bookmark_page": 1380,
+      "start": 1379,
+      "end": 1475
+    },
+    {
+      "id": "references",
+      "title": "References",
+      "bookmark_page": 1476,
+      "start": 1476,
+      "end": 1511
+    },
+    {
+      "id": "index",
+      "title": "Index",
+      "bookmark_page": 1512,
+      "start": 1512,
+      "end": 1563
+    }
+  ],
+  "sections": [
+    {
+      "id": "front.open",
+      "parent": "front",
+      "title": "Front matter — opening and contents",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": "contents",
+      "parent": "front",
+      "title": "Contents",
+      "start": 6,
+      "end": 11
+    },
+    {
+      "id": "acknowledgments",
+      "parent": "front",
+      "title": "Acknowledgments",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "id": "1.open",
+      "parent": "1",
+      "title": "Fundamentals of Quantitative Design and Analysis — opening and contents",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "id": "1.1",
+      "printed_id": "1.1",
+      "parent": "1",
+      "title": "Introduction",
+      "start": 19,
+      "end": 23
+    },
+    {
+      "id": "1.2",
+      "printed_id": "1.2",
+      "parent": "1",
+      "title": "Classes of Computers",
+      "start": 23,
+      "end": 29
+    },
+    {
+      "id": "1.3",
+      "printed_id": "1.3",
+      "parent": "1",
+      "title": "Defining Computer Architecture",
+      "start": 29,
+      "end": 36
+    },
+    {
+      "id": "1.4",
+      "printed_id": "1.4",
+      "parent": "1",
+      "title": "Trends in Technology",
+      "start": 37,
+      "end": 41
+    },
+    {
+      "id": "1.5",
+      "printed_id": "1.5",
+      "parent": "1",
+      "title": "Trends in Power and Energy in Integrated Circuits",
+      "start": 41,
+      "end": 49
+    },
+    {
+      "id": "1.6",
+      "printed_id": "1.6",
+      "parent": "1",
+      "title": "Trends in Cost",
+      "start": 49,
+      "end": 59
+    },
+    {
+      "id": "1.7",
+      "printed_id": "1.7",
+      "parent": "1",
+      "title": "Dependability",
+      "start": 59,
+      "end": 63
+    },
+    {
+      "id": "1.8",
+      "printed_id": "1.8",
+      "parent": "1",
+      "title": "Security",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "id": "1.9",
+      "printed_id": "1.9",
+      "parent": "1",
+      "title": "Measuring, Reporting, and Summarizing Performance",
+      "start": 64,
+      "end": 74
+    },
+    {
+      "id": "1.10",
+      "printed_id": "1.10",
+      "parent": "1",
+      "title": "Quantitative Principles of Computer Design",
+      "start": 74,
+      "end": 83
+    },
+    {
+      "id": "1.11",
+      "printed_id": "1.11",
+      "parent": "1",
+      "title": "Putting It All Together: Performance, Price, and Power",
+      "start": 83,
+      "end": 86
+    },
+    {
+      "id": "1.12",
+      "printed_id": "1.12",
+      "parent": "1",
+      "title": "Fallacies and Pitfalls",
+      "start": 86,
+      "end": 93
+    },
+    {
+      "id": "1.13",
+      "printed_id": "1.13",
+      "parent": "1",
+      "title": "Concluding Remarks",
+      "start": 93,
+      "end": 96
+    },
+    {
+      "id": "1.14",
+      "printed_id": "1.14",
+      "parent": "1",
+      "title": "Historical Perspectives and References",
+      "start": 96,
+      "end": 108
+    },
+    {
+      "id": "2.open",
+      "parent": "2",
+      "title": "Memory Hierarchy Design — opening and contents",
+      "start": 109,
+      "end": 110
+    },
+    {
+      "id": "2.1",
+      "printed_id": "2.1",
+      "parent": "2",
+      "title": "Introduction",
+      "start": 111,
+      "end": 118
+    },
+    {
+      "id": "2.2",
+      "printed_id": "2.2",
+      "parent": "2",
+      "title": "Memory Technology and Optimizations",
+      "start": 118,
+      "end": 128
+    },
+    {
+      "id": "2.3",
+      "printed_id": "2.3",
+      "parent": "2",
+      "title": "Ten Advanced Performance Optimizations for Memory Hierarchies",
+      "start": 128,
+      "end": 152
+    },
+    {
+      "id": "2.4",
+      "printed_id": "2.4",
+      "parent": "2",
+      "title": "Virtual Memory and Protection",
+      "start": 152,
+      "end": 156
+    },
+    {
+      "id": "2.5",
+      "printed_id": "2.5",
+      "parent": "2",
+      "title": "Cross-Cutting Issues: The Design of MemoryHierarchies",
+      "start": 156,
+      "end": 158
+    },
+    {
+      "id": "2.6",
+      "printed_id": "2.6",
+      "parent": "2",
+      "title": "Putting It All Together: Memory Hierarchies in the ARM Cortex-A53 and Intel Core i9 12900",
+      "start": 158,
+      "end": 170
+    },
+    {
+      "id": "2.7",
+      "printed_id": "2.7",
+      "parent": "2",
+      "title": "Fallacies and Pitfalls",
+      "start": 169,
+      "end": 172
+    },
+    {
+      "id": "2.8",
+      "printed_id": "2.8",
+      "parent": "2",
+      "title": "Concluding Remarks: Looking Ahead",
+      "start": 173,
+      "end": 175
+    },
+    {
+      "id": "2.9",
+      "printed_id": "2.9",
+      "parent": "2",
+      "title": "Historical Perspectives and References",
+      "start": 175,
+      "end": 190
+    },
+    {
+      "id": "3.open",
+      "parent": "3",
+      "title": "Instruction-Level Parallelism and Its Exploitation — opening and contents",
+      "start": 191,
+      "end": 192
+    },
+    {
+      "id": "3.1",
+      "printed_id": "3.1",
+      "parent": "3",
+      "title": "Introduction",
+      "start": 193,
+      "end": 200
+    },
+    {
+      "id": "3.2",
+      "printed_id": "3.2",
+      "parent": "3",
+      "title": "Basic Compiler Techniques for Exposing ILP",
+      "start": 201,
+      "end": 206
+    },
+    {
+      "id": "3.3",
+      "printed_id": "3.3",
+      "parent": "3",
+      "title": "Key ILP Concepts in Modern Superscalar Processors",
+      "start": 207,
+      "end": 214
+    },
+    {
+      "id": "3.4",
+      "printed_id": "3.4",
+      "parent": "3",
+      "title": "Reducing Branch Costs with Advanced Branch Prediction",
+      "start": 215,
+      "end": 231
+    },
+    {
+      "id": "3.5",
+      "printed_id": "3.5",
+      "parent": "3",
+      "title": "Overcoming Name Dependences with Register Renaming",
+      "start": 232,
+      "end": 237
+    },
+    {
+      "id": "3.6",
+      "printed_id": "3.6",
+      "parent": "3",
+      "title": "Overcoming Data Hazards with Dynamic Scheduling",
+      "start": 238,
+      "end": 246
+    },
+    {
+      "id": "3.7",
+      "printed_id": "3.7",
+      "parent": "3",
+      "title": "Overcoming Memory Dependences with Dynamic Disambiguation",
+      "start": 247,
+      "end": 250
+    },
+    {
+      "id": "3.8",
+      "printed_id": "3.8",
+      "parent": "3",
+      "title": "Advanced Issues in Modern Superscalar Processors",
+      "start": 251,
+      "end": 256
+    },
+    {
+      "id": "3.9",
+      "printed_id": "3.9",
+      "parent": "3",
+      "title": "Exploiting ILP Using Multiple Issue and Static Scheduling",
+      "start": 257,
+      "end": 260
+    },
+    {
+      "id": "3.10",
+      "printed_id": "3.10",
+      "parent": "3",
+      "title": "Cross-Cutting Issues",
+      "start": 261,
+      "end": 262
+    },
+    {
+      "id": "3.11",
+      "printed_id": "3.11",
+      "parent": "3",
+      "title": "Multithreading: Exploiting Thread-Level Parallelism to Improve Single Core Throughput",
+      "start": 263,
+      "end": 269
+    },
+    {
+      "id": "3.12",
+      "printed_id": "3.12",
+      "parent": "3",
+      "title": "Microarchitecture Side-Channel Attacks",
+      "start": 270,
+      "end": 272
+    },
+    {
+      "id": "3.13",
+      "printed_id": "3.13",
+      "parent": "3",
+      "title": "Putting It All Together: The Arm Cortex-A53 and the Intel Golden Cove Processors",
+      "start": 273,
+      "end": 282
+    },
+    {
+      "id": "3.14",
+      "printed_id": "3.14",
+      "parent": "3",
+      "title": "Fallacies and Pitfalls",
+      "start": 283,
+      "end": 289
+    },
+    {
+      "id": "3.15",
+      "printed_id": "3.15",
+      "parent": "3",
+      "title": "Concluding Remarks",
+      "start": 290,
+      "end": 291
+    },
+    {
+      "id": "3.16",
+      "printed_id": "3.16",
+      "parent": "3",
+      "title": "Historical Perspective and References",
+      "start": 292,
+      "end": 302
+    },
+    {
+      "id": "4.open",
+      "parent": "4",
+      "title": "Data-Level Parallelism in Vector, SIMD, and GPU Architectures — opening and contents",
+      "start": 303,
+      "end": 304
+    },
+    {
+      "id": "4.1",
+      "printed_id": "4.1",
+      "parent": "4",
+      "title": "Introduction",
+      "start": 305,
+      "end": 305
+    },
+    {
+      "id": "4.2",
+      "printed_id": "4.2",
+      "parent": "4",
+      "title": "Vector Architecture",
+      "start": 306,
+      "end": 325
+    },
+    {
+      "id": "4.3",
+      "printed_id": "4.3",
+      "parent": "4",
+      "title": "SIMD Instruction Set Extensions for Multimedia",
+      "start": 326,
+      "end": 334
+    },
+    {
+      "id": "4.4",
+      "printed_id": "4.4",
+      "parent": "4",
+      "title": "Graphics Processing Units",
+      "start": 335,
+      "end": 363
+    },
+    {
+      "id": "4.5",
+      "printed_id": "4.5",
+      "parent": "4",
+      "title": "Detecting and Enhancing Loop-Level Parallelism",
+      "start": 364,
+      "end": 372
+    },
+    {
+      "id": "4.6",
+      "printed_id": "4.6",
+      "parent": "4",
+      "title": "Cross-Cutting Issues",
+      "start": 373,
+      "end": 373
+    },
+    {
+      "id": "4.7",
+      "printed_id": "4.7",
+      "parent": "4",
+      "title": "Putting It All Together: Embedded Versus Server GPUs and Tesla Versus Core i7",
+      "start": 374,
+      "end": 382
+    },
+    {
+      "id": "4.8",
+      "printed_id": "4.8",
+      "parent": "4",
+      "title": "Fallacies and Pitfalls",
+      "start": 383,
+      "end": 384
+    },
+    {
+      "id": "4.9",
+      "printed_id": "4.9",
+      "parent": "4",
+      "title": "Concluding Remarks",
+      "start": 385,
+      "end": 385
+    },
+    {
+      "id": "4.10",
+      "printed_id": "4.10",
+      "parent": "4",
+      "title": "Historical Perspective and References",
+      "start": 386,
+      "end": 394
+    },
+    {
+      "id": "5.open",
+      "parent": "5",
+      "title": "Thread-Level Parallelism — opening and contents",
+      "start": 395,
+      "end": 396
+    },
+    {
+      "id": "5.1",
+      "printed_id": "5.1",
+      "parent": "5",
+      "title": "Introduction",
+      "start": 397,
+      "end": 404
+    },
+    {
+      "id": "5.2",
+      "printed_id": "5.2",
+      "parent": "5",
+      "title": "Multiprocessor Cache Coherence",
+      "start": 405,
+      "end": 408
+    },
+    {
+      "id": "5.3",
+      "printed_id": "5.3",
+      "parent": "5",
+      "title": "Maintaining Cache Coherence with Snooping",
+      "start": 409,
+      "end": 426
+    },
+    {
+      "id": "5.4",
+      "printed_id": "5.4",
+      "parent": "5",
+      "title": "Maintaining Cache Coherence with Directories",
+      "start": 427,
+      "end": 439
+    },
+    {
+      "id": "5.5",
+      "printed_id": "5.5",
+      "parent": "5",
+      "title": "Synchronization: The Basics",
+      "start": 440,
+      "end": 444
+    },
+    {
+      "id": "5.6",
+      "printed_id": "5.6",
+      "parent": "5",
+      "title": "Models of Memory Consistency: An Introduction",
+      "start": 445,
+      "end": 449
+    },
+    {
+      "id": "5.7",
+      "printed_id": "5.7",
+      "parent": "5",
+      "title": "Cross-Cutting Issues",
+      "start": 450,
+      "end": 452
+    },
+    {
+      "id": "5.8",
+      "printed_id": "5.8",
+      "parent": "5",
+      "title": "Putting It All Together: Multicore Processors and Their Performance",
+      "start": 453,
+      "end": 459
+    },
+    {
+      "id": "5.9",
+      "printed_id": "5.9",
+      "parent": "5",
+      "title": "Fallacies and Pitfalls",
+      "start": 460,
+      "end": 465
+    },
+    {
+      "id": "5.10",
+      "printed_id": "5.10",
+      "parent": "5",
+      "title": "The Future of Multicore Scaling",
+      "start": 466,
+      "end": 468
+    },
+    {
+      "id": "5.11",
+      "printed_id": "5.11",
+      "parent": "5",
+      "title": "Concluding Remarks",
+      "start": 469,
+      "end": 469
+    },
+    {
+      "id": "5.12",
+      "printed_id": "5.12",
+      "parent": "5",
+      "title": "Historical Perspectives and References",
+      "start": 470,
+      "end": 484
+    },
+    {
+      "id": "6.open",
+      "parent": "6",
+      "title": "Warehouse-Scale Architectures for Utility Computing — opening and contents",
+      "start": 485,
+      "end": 486
+    },
+    {
+      "id": "6.1",
+      "printed_id": "6.1",
+      "parent": "6",
+      "title": "Introduction",
+      "start": 487,
+      "end": 491
+    },
+    {
+      "id": "6.2",
+      "printed_id": "6.2",
+      "parent": "6",
+      "title": "Cloud Computing: The Return of Utility Computing",
+      "start": 492,
+      "end": 500
+    },
+    {
+      "id": "6.3",
+      "printed_id": "6.3",
+      "parent": "6",
+      "title": "Hardware Support for Virtualization",
+      "start": 501,
+      "end": 512
+    },
+    {
+      "id": "6.4",
+      "printed_id": "6.4",
+      "parent": "6",
+      "title": "Computer Architecture of Warehouse-Scale Computers",
+      "start": 513,
+      "end": 533
+    },
+    {
+      "id": "6.5",
+      "printed_id": "6.5",
+      "parent": "6",
+      "title": "The Architecture of High-Performance I/O Devices",
+      "start": 534,
+      "end": 540
+    },
+    {
+      "id": "6.6",
+      "printed_id": "6.6",
+      "parent": "6",
+      "title": "WSC Power Distribution and Cooling",
+      "start": 541,
+      "end": 547
+    },
+    {
+      "id": "6.7",
+      "printed_id": "6.7",
+      "parent": "6",
+      "title": "The Cost and Efficiency of Warehouse-scale Computing",
+      "start": 548,
+      "end": 556
+    },
+    {
+      "id": "6.8",
+      "printed_id": "6.8",
+      "parent": "6",
+      "title": "Putting It All Together: Custom Silicon in the AWS Cloud",
+      "start": 557,
+      "end": 569
+    },
+    {
+      "id": "6.9a",
+      "printed_id": "6.9",
+      "parent": "6",
+      "title": "Fallacies and Pitfalls",
+      "start": 570,
+      "end": 573
+    },
+    {
+      "id": "6.9b",
+      "printed_id": "6.9",
+      "parent": "6",
+      "title": "Concluding Remarks",
+      "start": 574,
+      "end": 574
+    },
+    {
+      "id": "6.10",
+      "printed_id": "6.10",
+      "parent": "6",
+      "title": "Historical Perspectives and References",
+      "start": 575,
+      "end": 600
+    },
+    {
+      "id": "7.open",
+      "parent": "7",
+      "title": "Domain-Specific Architectures — opening and contents",
+      "start": 601,
+      "end": 602
+    },
+    {
+      "id": "7.1",
+      "printed_id": "7.1",
+      "parent": "7",
+      "title": "Introduction",
+      "start": 603,
+      "end": 604
+    },
+    {
+      "id": "7.2",
+      "printed_id": "7.2",
+      "parent": "7",
+      "title": "Guidelines for DSAs",
+      "start": 605,
+      "end": 606
+    },
+    {
+      "id": "7.3",
+      "printed_id": "7.3",
+      "parent": "7",
+      "title": "Example Domain: Deep Neural Networks",
+      "start": 607,
+      "end": 618
+    },
+    {
+      "id": "7.4",
+      "printed_id": "7.4",
+      "parent": "7",
+      "title": "Google’s Tensor Processing Unit v4 and v4 lite, Data Center DNN Accelerators",
+      "start": 619,
+      "end": 625
+    },
+    {
+      "id": "7.5",
+      "printed_id": "7.5",
+      "parent": "7",
+      "title": "The NVIDIA A100 and T4 GPUs, Graphics, and DNN Accelerators for the Data Center",
+      "start": 626,
+      "end": 632
+    },
+    {
+      "id": "7.6",
+      "printed_id": "7.6",
+      "parent": "7",
+      "title": "Graphcore IPU Bow, a Data Center Accelerator for Training",
+      "start": 633,
+      "end": 634
+    },
+    {
+      "id": "7.7",
+      "printed_id": "7.7",
+      "parent": "7",
+      "title": "The Samsung Neural Processing Unit (NPU), a Smartphone Inference Accelerator",
+      "start": 635,
+      "end": 637
+    },
+    {
+      "id": "7.8",
+      "printed_id": "7.8",
+      "parent": "7",
+      "title": "Cross-Cutting Issues",
+      "start": 638,
+      "end": 641
+    },
+    {
+      "id": "7.9",
+      "printed_id": "7.9",
+      "parent": "7",
+      "title": "Putting It All Together: Comparing DNN Accelerators",
+      "start": 642,
+      "end": 645
+    },
+    {
+      "id": "7.10",
+      "printed_id": "7.10",
+      "parent": "7",
+      "title": "Fallacies and Pitfalls",
+      "start": 646,
+      "end": 648
+    },
+    {
+      "id": "7.11",
+      "printed_id": "7.11",
+      "parent": "7",
+      "title": "Concluding Remarks",
+      "start": 649,
+      "end": 649
+    },
+    {
+      "id": "7.12",
+      "printed_id": "7.12",
+      "parent": "7",
+      "title": "Historical Perspectives and References",
+      "start": 650,
+      "end": 666
+    },
+    {
+      "id": "A.open",
+      "parent": "A",
+      "title": "Instruction Set Principles — opening and contents",
+      "start": 667,
+      "end": 668
+    },
+    {
+      "id": "A.1",
+      "printed_id": "A.1",
+      "parent": "A",
+      "title": "Introduction",
+      "start": 669,
+      "end": 669
+    },
+    {
+      "id": "A.2",
+      "printed_id": "A.2",
+      "parent": "A",
+      "title": "Classifying Instruction Set Architectures",
+      "start": 670,
+      "end": 673
+    },
+    {
+      "id": "A.3",
+      "printed_id": "A.3",
+      "parent": "A",
+      "title": "Memory Addressing",
+      "start": 674,
+      "end": 679
+    },
+    {
+      "id": "A.4",
+      "printed_id": "A.4",
+      "parent": "A",
+      "title": "Type and Size of Operands",
+      "start": 680,
+      "end": 681
+    },
+    {
+      "id": "A.5",
+      "printed_id": "A.5",
+      "parent": "A",
+      "title": "Operations in the Instruction Set",
+      "start": 682,
+      "end": 682
+    },
+    {
+      "id": "A.6",
+      "printed_id": "A.6",
+      "parent": "A",
+      "title": "Instructions for Control Flow",
+      "start": 683,
+      "end": 687
+    },
+    {
+      "id": "A.7",
+      "printed_id": "A.7",
+      "parent": "A",
+      "title": "Encoding an Instruction Set",
+      "start": 688,
+      "end": 690
+    },
+    {
+      "id": "A.8",
+      "printed_id": "A.8",
+      "parent": "A",
+      "title": "Cross-Cutting Issues: The Role of Compilers",
+      "start": 691,
+      "end": 699
+    },
+    {
+      "id": "A.9",
+      "printed_id": "A.9",
+      "parent": "A",
+      "title": "Putting It All Together: The RISC-V Architecture",
+      "start": 700,
+      "end": 708
+    },
+    {
+      "id": "A.10",
+      "printed_id": "A.10",
+      "parent": "A",
+      "title": "Fallacies and Pitfalls",
+      "start": 709,
+      "end": 712
+    },
+    {
+      "id": "A.11",
+      "printed_id": "A.11",
+      "parent": "A",
+      "title": "Concluding Remarks",
+      "start": 713,
+      "end": 713
+    },
+    {
+      "id": "A.12",
+      "printed_id": "A.12",
+      "parent": "A",
+      "title": "Historical Perspective and References",
+      "start": 714,
+      "end": 722
+    },
+    {
+      "id": "B.open",
+      "parent": "B",
+      "title": "Review of Memory Hierarchy — opening and contents",
+      "start": 723,
+      "end": 724
+    },
+    {
+      "id": "B.1",
+      "printed_id": "B.1",
+      "parent": "B",
+      "title": "Introduction",
+      "start": 725,
+      "end": 737
+    },
+    {
+      "id": "B.2",
+      "printed_id": "B.2",
+      "parent": "B",
+      "title": "Cache Performance",
+      "start": 738,
+      "end": 744
+    },
+    {
+      "id": "B.3",
+      "printed_id": "B.3",
+      "parent": "B",
+      "title": "Six Basic Cache Optimizations",
+      "start": 745,
+      "end": 763
+    },
+    {
+      "id": "B.4",
+      "printed_id": "B.4",
+      "parent": "B",
+      "title": "Virtual Memory",
+      "start": 764,
+      "end": 772
+    },
+    {
+      "id": "B.5",
+      "printed_id": "B.5",
+      "parent": "B",
+      "title": "Protection and Examples of Virtual Memory",
+      "start": 773,
+      "end": 780
+    },
+    {
+      "id": "B.6",
+      "printed_id": "B.6",
+      "parent": "B",
+      "title": "Fallacies and Pitfalls",
+      "start": 781,
+      "end": 782
+    },
+    {
+      "id": "B.7",
+      "printed_id": "B.7",
+      "parent": "B",
+      "title": "Concluding Remarks",
+      "start": 783,
+      "end": 783
+    },
+    {
+      "id": "B.8",
+      "printed_id": "B.8",
+      "parent": "B",
+      "title": "Historical Perspective and References",
+      "start": 783,
+      "end": 792
+    },
+    {
+      "id": "C.open",
+      "parent": "C",
+      "title": "Pipelining: Basic and Intermediate Concepts — opening and contents",
+      "start": 793,
+      "end": 794
+    },
+    {
+      "id": "C.1",
+      "printed_id": "C.1",
+      "parent": "C",
+      "title": "Introduction",
+      "start": 795,
+      "end": 802
+    },
+    {
+      "id": "C.2",
+      "printed_id": "C.2",
+      "parent": "C",
+      "title": "The Major Hurdle of Pipelining—Pipeline Hazards",
+      "start": 803,
+      "end": 819
+    },
+    {
+      "id": "C.3",
+      "printed_id": "C.3",
+      "parent": "C",
+      "title": "How Is Pipelining Implemented?",
+      "start": 820,
+      "end": 831
+    },
+    {
+      "id": "C.4",
+      "printed_id": "C.4",
+      "parent": "C",
+      "title": "What Makes Pipelining Hard to Implement?",
+      "start": 832,
+      "end": 838
+    },
+    {
+      "id": "C.5",
+      "printed_id": "C.5",
+      "parent": "C",
+      "title": "Extending the RISC V Integer Pipeline to Handle Multicycle Operations",
+      "start": 839,
+      "end": 848
+    },
+    {
+      "id": "C.6",
+      "printed_id": "C.6",
+      "parent": "C",
+      "title": "Putting It All Together: The MIPS R4000 Pipeline",
+      "start": 849,
+      "end": 858
+    },
+    {
+      "id": "C.7",
+      "printed_id": "C.7",
+      "parent": "C",
+      "title": "Cross-Cutting Issues",
+      "start": 859,
+      "end": 863
+    },
+    {
+      "id": "C.8",
+      "printed_id": "C.8",
+      "parent": "C",
+      "title": "Fallacies and Pitfalls",
+      "start": 864,
+      "end": 864
+    },
+    {
+      "id": "C.9",
+      "printed_id": "C.9",
+      "parent": "C",
+      "title": "Concluding Remarks",
+      "start": 865,
+      "end": 865
+    },
+    {
+      "id": "C.10",
+      "printed_id": "C.10",
+      "parent": "C",
+      "title": "Historical Perspective and References",
+      "start": 865,
+      "end": 872
+    },
+    {
+      "id": "D.open",
+      "parent": "D",
+      "title": "Storage Systems — opening and contents",
+      "start": 873,
+      "end": 874
+    },
+    {
+      "id": "D.1",
+      "printed_id": "D.1",
+      "parent": "D",
+      "title": "Introduction",
+      "start": 875,
+      "end": 875
+    },
+    {
+      "id": "D.2",
+      "printed_id": "D.2",
+      "parent": "D",
+      "title": "Advanced Topics in Disk Storage",
+      "start": 875,
+      "end": 882
+    },
+    {
+      "id": "D.3",
+      "printed_id": "D.3",
+      "parent": "D",
+      "title": "Definition and Examples of Real Faults and Failures",
+      "start": 883,
+      "end": 887
+    },
+    {
+      "id": "D.4",
+      "printed_id": "D.4",
+      "parent": "D",
+      "title": "I/O Performance, Reliability Measures, and Benchmarks",
+      "start": 888,
+      "end": 895
+    },
+    {
+      "id": "D.5",
+      "printed_id": "D.5",
+      "parent": "D",
+      "title": "A Little Queuing Theory",
+      "start": 896,
+      "end": 906
+    },
+    {
+      "id": "D.6",
+      "printed_id": "D.6",
+      "parent": "D",
+      "title": "Crosscutting Issues Point-to-Point Links and Switches Replacing Buses",
+      "start": 907,
+      "end": 908
+    },
+    {
+      "id": "D.7",
+      "printed_id": "D.7",
+      "parent": "D",
+      "title": "Designing and Evaluating an I/O System—The Internet Archive Cluster",
+      "start": 909,
+      "end": 914
+    },
+    {
+      "id": "D.8",
+      "printed_id": "D.8",
+      "parent": "D",
+      "title": "Putting It All Together: NetApp FAS6000 Filer",
+      "start": 915,
+      "end": 916
+    },
+    {
+      "id": "D.9",
+      "printed_id": "D.9",
+      "parent": "D",
+      "title": "Fallacies and Pitfalls",
+      "start": 917,
+      "end": 919
+    },
+    {
+      "id": "D.10",
+      "printed_id": "D.10",
+      "parent": "D",
+      "title": "Concluding Remarks",
+      "start": 920,
+      "end": 921
+    },
+    {
+      "id": "D.11",
+      "printed_id": "D.11",
+      "parent": "D",
+      "title": "Historical Perspective and References",
+      "start": 922,
+      "end": 942
+    },
+    {
+      "id": "E.open",
+      "parent": "E",
+      "title": "Embedded Systems — opening and contents",
+      "start": 943,
+      "end": 944
+    },
+    {
+      "id": "E.1",
+      "printed_id": "E.1",
+      "parent": "E",
+      "title": "Introduction",
+      "start": 945,
+      "end": 947
+    },
+    {
+      "id": "E.2",
+      "printed_id": "E.2",
+      "parent": "E",
+      "title": "Signal Processing and Embedded Applications: The Digital Signal Processor",
+      "start": 948,
+      "end": 953
+    },
+    {
+      "id": "E.3",
+      "printed_id": "E.3",
+      "parent": "E",
+      "title": "Embedded Benchmarks",
+      "start": 954,
+      "end": 955
+    },
+    {
+      "id": "E.4",
+      "printed_id": "E.4",
+      "parent": "E",
+      "title": "Embedded Multiprocessors",
+      "start": 956,
+      "end": 957
+    },
+    {
+      "id": "E.5",
+      "printed_id": "E.5",
+      "parent": "E",
+      "title": "Case Study: The Emotion Engine of the Sony PlayStation 2",
+      "start": 958,
+      "end": 961
+    },
+    {
+      "id": "E.6",
+      "printed_id": "E.6",
+      "parent": "E",
+      "title": "Case Study: Sanyo VPC-SX500 Digital Camera",
+      "start": 962,
+      "end": 962
+    },
+    {
+      "id": "E.7",
+      "printed_id": "E.7",
+      "parent": "E",
+      "title": "Case Study: Inside a Cell Phone",
+      "start": 963,
+      "end": 968
+    },
+    {
+      "id": "E.8",
+      "printed_id": "E.8",
+      "parent": "E",
+      "title": "Concluding Remarks",
+      "start": 969,
+      "end": 970
+    },
+    {
+      "id": "F.open",
+      "parent": "F",
+      "title": "Interconnection Networks — opening and contents",
+      "start": 971,
+      "end": 972
+    },
+    {
+      "id": "F.1",
+      "printed_id": "F.1",
+      "parent": "F",
+      "title": "Introduction",
+      "start": 973,
+      "end": 976
+    },
+    {
+      "id": "F.2",
+      "printed_id": "F.2",
+      "parent": "F",
+      "title": "Interconnecting Two Devices",
+      "start": 977,
+      "end": 991
+    },
+    {
+      "id": "F.3",
+      "printed_id": "F.3",
+      "parent": "F",
+      "title": "Connecting More than Two Devices",
+      "start": 992,
+      "end": 1000
+    },
+    {
+      "id": "F.4",
+      "printed_id": "F.4",
+      "parent": "F",
+      "title": "Network Topology",
+      "start": 1001,
+      "end": 1015
+    },
+    {
+      "id": "F.5",
+      "printed_id": "F.5",
+      "parent": "F",
+      "title": "Network Routing, Arbitration, and Switching",
+      "start": 1016,
+      "end": 1027
+    },
+    {
+      "id": "F.6",
+      "printed_id": "F.6",
+      "parent": "F",
+      "title": "Switch Microarchitecture",
+      "start": 1028,
+      "end": 1038
+    },
+    {
+      "id": "F.7",
+      "printed_id": "F.7",
+      "parent": "F",
+      "title": "Practical Issues for Commercial Interconnection Networks",
+      "start": 1039,
+      "end": 1045
+    },
+    {
+      "id": "F.8",
+      "printed_id": "F.8",
+      "parent": "F",
+      "title": "Examples of Interconnection Networks",
+      "start": 1046,
+      "end": 1057
+    },
+    {
+      "id": "F.9",
+      "printed_id": "F.9",
+      "parent": "F",
+      "title": "Internetworking",
+      "start": 1058,
+      "end": 1059
+    },
+    {
+      "id": "F.10",
+      "printed_id": "F.10",
+      "parent": "F",
+      "title": "Crosscutting Issues for Interconnection Networks",
+      "start": 1060,
+      "end": 1064
+    },
+    {
+      "id": "F.11",
+      "printed_id": "F.11",
+      "parent": "F",
+      "title": "Fallacies and Pitfalls",
+      "start": 1065,
+      "end": 1071
+    },
+    {
+      "id": "F.12",
+      "printed_id": "F.12",
+      "parent": "F",
+      "title": "Concluding Remarks",
+      "start": 1072,
+      "end": 1073
+    },
+    {
+      "id": "F.13",
+      "printed_id": "F.13",
+      "parent": "F",
+      "title": "Historical Perspective and References",
+      "start": 1074,
+      "end": 1092
+    },
+    {
+      "id": "G.open",
+      "parent": "G",
+      "title": "Vector Processors in More Depth — opening and contents",
+      "start": 1093,
+      "end": 1094
+    },
+    {
+      "id": "G.1",
+      "printed_id": "G.1",
+      "parent": "G",
+      "title": "Introduction",
+      "start": 1095,
+      "end": 1095
+    },
+    {
+      "id": "G.2",
+      "printed_id": "G.2",
+      "parent": "G",
+      "title": "Vector Performance in More Depth",
+      "start": 1095,
+      "end": 1101
+    },
+    {
+      "id": "G.3",
+      "printed_id": "G.3",
+      "parent": "G",
+      "title": "Vector Memory Systems in More Depth",
+      "start": 1102,
+      "end": 1103
+    },
+    {
+      "id": "G.4",
+      "printed_id": "G.4",
+      "parent": "G",
+      "title": "Enhancing Vector Performance",
+      "start": 1104,
+      "end": 1106
+    },
+    {
+      "id": "G.5",
+      "printed_id": "G.5",
+      "parent": "G",
+      "title": "Effectiveness of Compiler Vectorization",
+      "start": 1107,
+      "end": 1107
+    },
+    {
+      "id": "G.6",
+      "printed_id": "G.6",
+      "parent": "G",
+      "title": "Putting It All Together: Performance of Vector Processors",
+      "start": 1108,
+      "end": 1113
+    },
+    {
+      "id": "G.7",
+      "printed_id": "G.7",
+      "parent": "G",
+      "title": "A Modern Vector Supercomputer: The Cray X1",
+      "start": 1114,
+      "end": 1117
+    },
+    {
+      "id": "G.8",
+      "printed_id": "G.8",
+      "parent": "G",
+      "title": "Concluding Remarks",
+      "start": 1118,
+      "end": 1118
+    },
+    {
+      "id": "G.9",
+      "printed_id": "G.9",
+      "parent": "G",
+      "title": "Historical Perspective and References",
+      "start": 1119,
+      "end": 1128
+    },
+    {
+      "id": "H.open",
+      "parent": "H",
+      "title": "Hardware and Software for VLIW and EPIC — opening and contents",
+      "start": 1129,
+      "end": 1130
+    },
+    {
+      "id": "H.1",
+      "printed_id": "H.1",
+      "parent": "H",
+      "title": "Introduction: Exploiting Instruction-Level Parallelism Statically",
+      "start": 1131,
+      "end": 1131
+    },
+    {
+      "id": "H.2",
+      "printed_id": "H.2",
+      "parent": "H",
+      "title": "Detecting and Enhancing Loop-Level Parallelism",
+      "start": 1131,
+      "end": 1140
+    },
+    {
+      "id": "H.3",
+      "printed_id": "H.3",
+      "parent": "H",
+      "title": "Scheduling and Structuring Code for Parallelism",
+      "start": 1141,
+      "end": 1151
+    },
+    {
+      "id": "H.4",
+      "printed_id": "H.4",
+      "parent": "H",
+      "title": "Hardware Support for Exposing Parallelism: Predicated Instructions",
+      "start": 1152,
+      "end": 1155
+    },
+    {
+      "id": "H.5",
+      "printed_id": "H.5",
+      "parent": "H",
+      "title": "Hardware Support for Compiler Speculation",
+      "start": 1156,
+      "end": 1160
+    },
+    {
+      "id": "H.6",
+      "printed_id": "H.6",
+      "parent": "H",
+      "title": "The Intel IA-64 Architecture and Itanium Processor",
+      "start": 1161,
+      "end": 1171
+    },
+    {
+      "id": "H.7",
+      "printed_id": "H.7",
+      "parent": "H",
+      "title": "Concluding Remarks",
+      "start": 1172,
+      "end": 1174
+    },
+    {
+      "id": "I.open",
+      "parent": "I",
+      "title": "Large-Scale Multiprocessors and Scientific Applications — opening and contents",
+      "start": 1175,
+      "end": 1176
+    },
+    {
+      "id": "I.1",
+      "printed_id": "I.1",
+      "parent": "I",
+      "title": "Introduction",
+      "start": 1177,
+      "end": 1177
+    },
+    {
+      "id": "I.2",
+      "printed_id": "I.2",
+      "parent": "I",
+      "title": "Interprocessor Communication: The Critical Performance Issue",
+      "start": 1178,
+      "end": 1180
+    },
+    {
+      "id": "I.3",
+      "printed_id": "I.3",
+      "parent": "I",
+      "title": "Characteristics of Scientific Applications",
+      "start": 1181,
+      "end": 1186
+    },
+    {
+      "id": "I.4",
+      "printed_id": "I.4",
+      "parent": "I",
+      "title": "Synchronization: Scaling Up",
+      "start": 1187,
+      "end": 1195
+    },
+    {
+      "id": "I.5",
+      "printed_id": "I.5",
+      "parent": "I",
+      "title": "Performance of Scientific Applications on Shared-Memory Multiprocessors",
+      "start": 1196,
+      "end": 1204
+    },
+    {
+      "id": "I.6",
+      "printed_id": "I.6",
+      "parent": "I",
+      "title": "Performance Measurement of Parallel Processors with Scientific Applications",
+      "start": 1205,
+      "end": 1208
+    },
+    {
+      "id": "I.7",
+      "printed_id": "I.7",
+      "parent": "I",
+      "title": "Implementing Cache Coherence",
+      "start": 1209,
+      "end": 1215
+    },
+    {
+      "id": "I.8",
+      "printed_id": "I.8",
+      "parent": "I",
+      "title": "The Custom Cluster Approach: Blue Gene/L",
+      "start": 1216,
+      "end": 1218
+    },
+    {
+      "id": "I.9",
+      "printed_id": "I.9",
+      "parent": "I",
+      "title": "Concluding Remarks",
+      "start": 1219,
+      "end": 1222
+    },
+    {
+      "id": "J.open",
+      "parent": "J",
+      "title": "Computer Arithmetic — opening and contents",
+      "start": 1223,
+      "end": 1224
+    },
+    {
+      "id": "J.1",
+      "printed_id": "J.1",
+      "parent": "J",
+      "title": "Introduction",
+      "start": 1225,
+      "end": 1225
+    },
+    {
+      "id": "J.2",
+      "printed_id": "J.2",
+      "parent": "J",
+      "title": "Basic Techniques of Integer Arithmetic",
+      "start": 1225,
+      "end": 1235
+    },
+    {
+      "id": "J.3",
+      "printed_id": "J.3",
+      "parent": "J",
+      "title": "Floating Point",
+      "start": 1236,
+      "end": 1239
+    },
+    {
+      "id": "J.4",
+      "printed_id": "J.4",
+      "parent": "J",
+      "title": "Floating-Point Multiplication",
+      "start": 1240,
+      "end": 1244
+    },
+    {
+      "id": "J.5",
+      "printed_id": "J.5",
+      "parent": "J",
+      "title": "Floating-Point Addition",
+      "start": 1245,
+      "end": 1250
+    },
+    {
+      "id": "J.6",
+      "printed_id": "J.6",
+      "parent": "J",
+      "title": "Division and Remainder",
+      "start": 1251,
+      "end": 1255
+    },
+    {
+      "id": "J.7",
+      "printed_id": "J.7",
+      "parent": "J",
+      "title": "More on Floating-Point Arithmetic",
+      "start": 1256,
+      "end": 1260
+    },
+    {
+      "id": "J.8",
+      "printed_id": "J.8",
+      "parent": "J",
+      "title": "Speeding Up Integer Addition",
+      "start": 1261,
+      "end": 1267
+    },
+    {
+      "id": "J.9",
+      "printed_id": "J.9",
+      "parent": "J",
+      "title": "Speeding Up Integer Multiplication and Division",
+      "start": 1268,
+      "end": 1279
+    },
+    {
+      "id": "J.10",
+      "printed_id": "J.10",
+      "parent": "J",
+      "title": "Putting It All Together",
+      "start": 1280,
+      "end": 1285
+    },
+    {
+      "id": "J.11",
+      "printed_id": "J.11",
+      "parent": "J",
+      "title": "Fallacies and Pitfalls",
+      "start": 1286,
+      "end": 1286
+    },
+    {
+      "id": "J.12",
+      "printed_id": "J.12",
+      "parent": "J",
+      "title": "Historical Perspective and References",
+      "start": 1286,
+      "end": 1298
+    },
+    {
+      "id": "K.open",
+      "parent": "K",
+      "title": "Survey of Instruction Set Architectures — opening and contents",
+      "start": 1299,
+      "end": 1300
+    },
+    {
+      "id": "K.1",
+      "printed_id": "K.1",
+      "parent": "K",
+      "title": "Introduction",
+      "start": 1301,
+      "end": 1301
+    },
+    {
+      "id": "K.2",
+      "printed_id": "K.2",
+      "parent": "K",
+      "title": "A Survey of RISC Architectures for Desktop, Server,and Embedded Computers",
+      "start": 1302,
+      "end": 1328
+    },
+    {
+      "id": "K.3",
+      "printed_id": "K.3",
+      "parent": "K",
+      "title": "The Intel 80x86",
+      "start": 1329,
+      "end": 1348
+    },
+    {
+      "id": "K.4",
+      "printed_id": "K.4",
+      "parent": "K",
+      "title": "The VAX Architecture",
+      "start": 1349,
+      "end": 1368
+    },
+    {
+      "id": "K.5",
+      "printed_id": "K.5",
+      "parent": "K",
+      "title": "The IBM 360/370 Architecture for Mainframe Computers",
+      "start": 1369,
+      "end": 1372
+    },
+    {
+      "id": "K.6",
+      "printed_id": "K.6",
+      "parent": "K",
+      "title": "Historical Perspective and References",
+      "start": 1373,
+      "end": 1377
+    },
+    {
+      "id": "M.open",
+      "parent": "M",
+      "title": "Historical Perspectives and References — opening and contents",
+      "start": 1379,
+      "end": 1380
+    },
+    {
+      "id": "M.1",
+      "printed_id": "M.1",
+      "parent": "M",
+      "title": "Introduction",
+      "start": 1381,
+      "end": 1381
+    },
+    {
+      "id": "M.2",
+      "printed_id": "M.2",
+      "parent": "M",
+      "title": "The Early Development of Computers (Chapter 1)",
+      "start": 1381,
+      "end": 1387
+    },
+    {
+      "id": "M.3",
+      "printed_id": "M.3",
+      "parent": "M",
+      "title": "The Development of Memory Hierarchy and Protection (Chapter 2 and Appendix B)",
+      "start": 1388,
+      "end": 1395
+    },
+    {
+      "id": "M.4",
+      "printed_id": "M.4",
+      "parent": "M",
+      "title": "The Evolution of Instruction Sets (Appendices A, J, and K)",
+      "start": 1396,
+      "end": 1406
+    },
+    {
+      "id": "M.5",
+      "printed_id": "M.5",
+      "parent": "M",
+      "title": "The Development of Pipelining and Instruction-Level Parallelism (Chapter 3 and Appendices C and H)",
+      "start": 1407,
+      "end": 1424
+    },
+    {
+      "id": "M.6",
+      "printed_id": "M.6",
+      "parent": "M",
+      "title": "The Development of SIMD Supercomputers, Vector Computers, Multimedia SIMD Instruction Extensions, and Graphical Processor Units (Chapter 4)",
+      "start": 1425,
+      "end": 1435
+    },
+    {
+      "id": "M.7",
+      "printed_id": "M.7",
+      "parent": "M",
+      "title": "The History of Multiprocessors and Parallel Processing (Chapter 5 and Appendices F, G, and I)",
+      "start": 1436,
+      "end": 1454
+    },
+    {
+      "id": "M.8",
+      "printed_id": "M.8",
+      "parent": "M",
+      "title": "The Development of Clusters (Chapter 6)",
+      "start": 1455,
+      "end": 1460
+    },
+    {
+      "id": "M.9",
+      "printed_id": "M.9",
+      "parent": "M",
+      "title": "Historical Perspectives and References",
+      "start": 1461,
+      "end": 1465
+    },
+    {
+      "id": "M.10",
+      "printed_id": "M.10",
+      "parent": "M",
+      "title": "The History of Magnetic Storage, RAID, and I/O Buses (Appendix D)",
+      "start": 1466,
+      "end": 1475
+    }
+  ],
+  "supplements": [
+    {
+      "parent": "1",
+      "title": "Case Studies and Exercises",
+      "printed_page": "79",
+      "physical_page": 96
+    },
+    {
+      "parent": "1",
+      "title": "Reference",
+      "printed_page": "91",
+      "physical_page": 108
+    },
+    {
+      "parent": "2",
+      "title": "Case Studies and Exercises",
+      "printed_page": "158",
+      "physical_page": 175
+    },
+    {
+      "parent": "3",
+      "title": "Case Studies and Exercises",
+      "printed_page": "275",
+      "physical_page": 292
+    },
+    {
+      "parent": "3",
+      "title": "Additional References",
+      "printed_page": "284",
+      "physical_page": 301
+    },
+    {
+      "parent": "4",
+      "title": "Case Study and Exercises",
+      "printed_page": "369",
+      "physical_page": 386
+    },
+    {
+      "parent": "4",
+      "title": "References",
+      "printed_page": "376",
+      "physical_page": 393
+    },
+    {
+      "parent": "5",
+      "title": "Case Studies and Exercises",
+      "printed_page": "453",
+      "physical_page": 470
+    },
+    {
+      "parent": "6",
+      "title": "Case Studies and Exercises",
+      "printed_page": "558",
+      "physical_page": 575
+    },
+    {
+      "parent": "6",
+      "title": "References",
+      "printed_page": "581",
+      "physical_page": 598
+    },
+    {
+      "parent": "7",
+      "title": "Case Studies and Exercises",
+      "printed_page": "633",
+      "physical_page": 650
+    },
+    {
+      "parent": "7",
+      "title": "References",
+      "printed_page": "648",
+      "physical_page": 665
+    },
+    {
+      "parent": "A",
+      "title": "Exercises",
+      "printed_page": "A-47",
+      "physical_page": 714
+    },
+    {
+      "parent": "B",
+      "title": "Exercises",
+      "printed_page": "B-60",
+      "physical_page": 783
+    },
+    {
+      "parent": "C",
+      "title": "Updated Exercises",
+      "printed_page": "C-72",
+      "physical_page": 865
+    },
+    {
+      "parent": "D",
+      "title": "Case Studies with Exercises",
+      "printed_page": "D-49",
+      "physical_page": 922
+    },
+    {
+      "parent": "F",
+      "title": "Exercises",
+      "printed_page": "F-110",
+      "physical_page": 1081
+    },
+    {
+      "parent": "F",
+      "title": "References",
+      "printed_page": "F-117",
+      "physical_page": 1088
+    },
+    {
+      "parent": "G",
+      "title": "Exercises",
+      "printed_page": "G-28",
+      "physical_page": 1121
+    },
+    {
+      "parent": "G",
+      "title": "References",
+      "printed_page": "G-33",
+      "physical_page": 1126
+    },
+    {
+      "parent": "H",
+      "title": "Reference",
+      "printed_page": "H-44",
+      "physical_page": 1173
+    },
+    {
+      "parent": "J",
+      "title": "Exercises",
+      "printed_page": "J-66",
+      "physical_page": 1289
+    }
+  ],
+  "exact_duplicate_text_pages": []
+}

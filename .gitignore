@@ -1,0 +1,15 @@
+# Copyrighted book and local translation material: keep out of public commits.
+*.[Pp][Dd][Ff]
+/source/units/
+/translation/units/
+# /translation/chapter-1.md
+/assets/extracted/
+/assets/pages/
+
+# Local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+.idea/
