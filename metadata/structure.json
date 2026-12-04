@@ -398,7 +398,7 @@
       "parent": "3",
       "title": "Introduction",
       "start": 193,
-      "end": 200
+      "end": 201
     },
     {
       "id": "3.2",
@@ -406,7 +406,7 @@
       "parent": "3",
       "title": "Basic Compiler Techniques for Exposing ILP",
       "start": 201,
-      "end": 206
+      "end": 207
     },
     {
       "id": "3.3",
@@ -414,7 +414,7 @@
       "parent": "3",
       "title": "Key ILP Concepts in Modern Superscalar Processors",
       "start": 207,
-      "end": 214
+      "end": 215
     },
     {
       "id": "3.4",
@@ -438,7 +438,7 @@
       "parent": "3",
       "title": "Overcoming Data Hazards with Dynamic Scheduling",
       "start": 238,
-      "end": 246
+      "end": 247
     },
     {
       "id": "3.7",
@@ -446,7 +446,7 @@
       "parent": "3",
       "title": "Overcoming Memory Dependences with Dynamic Disambiguation",
       "start": 247,
-      "end": 250
+      "end": 251
     },
     {
       "id": "3.8",
@@ -454,7 +454,7 @@
       "parent": "3",
       "title": "Advanced Issues in Modern Superscalar Processors",
       "start": 251,
-      "end": 256
+      "end": 257
     },
     {
       "id": "3.9",
@@ -462,7 +462,7 @@
       "parent": "3",
       "title": "Exploiting ILP Using Multiple Issue and Static Scheduling",
       "start": 257,
-      "end": 260
+      "end": 261
     },
     {
       "id": "3.10",
@@ -470,7 +470,7 @@
       "parent": "3",
       "title": "Cross-Cutting Issues",
       "start": 261,
-      "end": 262
+      "end": 263
     },
     {
       "id": "3.11",
@@ -478,7 +478,7 @@
       "parent": "3",
       "title": "Multithreading: Exploiting Thread-Level Parallelism to Improve Single Core Throughput",
       "start": 263,
-      "end": 269
+      "end": 270
     },
     {
       "id": "3.12",
@@ -486,7 +486,7 @@
       "parent": "3",
       "title": "Microarchitecture Side-Channel Attacks",
       "start": 270,
-      "end": 272
+      "end": 273
     },
     {
       "id": "3.13",
@@ -494,7 +494,7 @@
       "parent": "3",
       "title": "Putting It All Together: The Arm Cortex-A53 and the Intel Golden Cove Processors",
       "start": 273,
-      "end": 282
+      "end": 283
     },
     {
       "id": "3.14",
@@ -502,7 +502,7 @@
       "parent": "3",
       "title": "Fallacies and Pitfalls",
       "start": 283,
-      "end": 289
+      "end": 290
     },
     {
       "id": "3.15",

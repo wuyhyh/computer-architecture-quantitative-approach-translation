@@ -115,6 +115,29 @@ terms:
   control hazard: 控制冒险
   data dependence: 数据相关
   name dependence: 名称相关
+  antidependence: 反相关
+  output dependence: 输出相关
+  control dependence: 控制相关
+  basic block: 基本块
+  loop-level parallelism: 循环级并行
+  program order: 程序顺序
+  data flow: 数据流
+  pipeline interlock: 流水线互锁
+  loop unrolling: 循环展开
+  register pressure: 寄存器压力
+  liveness: 活性
+  software speculation: 软件推测
+  hardware speculation: 硬件推测
+  static issue: 静态发射
+  functional unit: 功能单元
+  strip mining: 分段开采
+  instruction bundle: 指令束
+  physical register: 物理寄存器
+  architectural register: 体系结构寄存器
+  precise exception: 精确异常
+  branch direction prediction: 方向预测
+  branch target prediction: 目标预测
+  in-order commit: 顺序提交
   false dependence: 假相关
   register renaming: 寄存器重命名
   dynamic scheduling: 动态调度
@@ -134,6 +157,10 @@ terms:
   memory bank: 存储体
   memory rank: 存储器排
   row buffer: 行缓冲区
+  row buffer hit: 行缓冲区命中
+  row buffer miss: 行缓冲区缺失
+  open-page policy: 开放页策略
+  close-page policy: 关闭页策略
   row access strobe: 行地址选通
   column access strobe: 列地址选通
   precharge: 预充电
@@ -169,7 +196,6 @@ terms:
   write buffer: 写缓冲区
   write merging: 写合并
   last level cache: 末级缓存
-  high bandwidth memory: 高带宽存储器
   nonuniform memory architecture: 非均匀存储器体系结构
   alloy cache: 合金缓存
   way-predicting cache: 预测路的缓存
@@ -177,6 +203,10 @@ terms:
   miss status holding register: 缺失状态保持寄存器
   critical word first: 关键字优先
   early restart: 提前重启
+  way prediction: 路预测
+  nonuniform cache access: 非均匀缓存访问
+  victim selection: 牺牲项选择
+  Chipkill: 整片纠错
   hardware prefetching: 硬件预取
   compiler-controlled prefetching: 编译器控制的预取
   virtual index physical tag: 虚拟索引、物理标记
@@ -228,6 +258,13 @@ terms:
   side channel: 侧信道
   instruction speculation: 指令推测
   hardware multithreading: 硬件多线程
+  fine-grained multithreading: 细粒度多线程
+  coarse-grained multithreading: 粗粒度多线程
+  simultaneous multithreading: 同时多线程
+  trace scheduling: 踪迹调度
+  speculative load hardening: 推测性加载加固
+  transient execution attack: 瞬态执行攻击
+  microarchitecture side-channel attack: 微体系结构侧信道攻击
   fallacy: 谬误
   pitfall: 陷阱
   cloud computing: 云计算
@@ -258,11 +295,36 @@ terms:
   strong scaling: 强扩展
   weak scaling: 弱扩展
   scaled speedup: 规模化加速比
-  power gating: 电源门控
-  dark silicon: 暗硅
   active idle: 活动空闲状态
-  thermal design power: 热设计功率
   stock keeping unit: 库存单位
   symmetric multiprocessor: 对称多处理器
   chip fabrication yield: 芯片制造成品率
+  correlating predictor: 相关预测器
+  tournament predictor: 锦标赛预测器
+  tagged hybrid predictor: 带标记的混合预测器
+  branch-target buffer: 分支目标缓冲区
+  branch folding: 分支折叠
+  return address stack: 返回地址栈
+  integrated instruction fetch unit: 集成式取指单元
+  decoupled front-end: 解耦前端
+  unified register file: 统一寄存器文件
+  renaming map: 重命名映射表
+  architectural map: 体系结构映射表
+  architectural register file: 体系结构寄存器文件
+  centralized scheduler: 集中式调度器
+  distributed scheduler: 分布式调度器
+  instruction wakeup: 指令唤醒
+  instruction dispatch: 指令分派
+  load/store queue: 加载存储队列
+  age matrix: 年龄矩阵
+  load bypassing: 加载旁路
+  store forwarding: 存储前递
+  speculative memory disambiguation: 推测性存储器消歧
+  store set: 存储集合
+  store set ID table: 存储集合 ID 表
+  last fetched store table: 最近取出的存储指令表
+  value prediction: 值预测
+  register lifetime: 寄存器生存期
+  compressed sparse row: 压缩稀疏行
+  Newton-Raphson iteration: 牛顿—拉夫森迭代
 
