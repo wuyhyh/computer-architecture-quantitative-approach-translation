@@ -46,7 +46,11 @@ SHARED_BOUNDARIES = {("1.1", "1.2"): 23, ("1.2", "1.3"): 29,
                      ("2.1", "2.2"): 118, ("2.2", "2.3"): 128,
                      ("2.3", "2.4"): 152, ("2.4", "2.5"): 156,
                      ("2.5", "2.6"): 158, ("2.6", "2.7"): 169,
-                     ("2.8", "2.9"): 175}
+                     ("2.8", "2.9"): 175, ("4.1", "4.2"): 306,
+                     ("4.2", "4.3"): 326, ("4.3", "4.4"): 335,
+                     ("4.5", "4.6"): 373, ("4.6", "4.7"): 374,
+                     ("4.7", "4.8"): 383, ("4.8", "4.9"): 385,
+                     ("4.9", "4.10"): 386}
 
 
 def run(*args: str) -> str:
@@ -121,6 +125,10 @@ def contents() -> dict:
             # after the 2.7 heading on page 169.
             if entry["id"] == "2.6":
                 entry["end"] = 170
+            # Figures 4.27 and 4.28 finish 4.4 on pages 365–366, while
+            # the 4.5 text begins on page 364 beneath the preceding section.
+            if entry["id"] == "4.4":
+                entry["end"] = 366
     supplements = []
     for gid, listed in SUPPLEMENTS.items():
         group = lookup[gid]
@@ -168,7 +176,7 @@ def build() -> None:
     (META / "structure.json").write_text(json.dumps({k: v for k, v in data.items() if k != "pages"},
                                                ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     with (META / "page-map.csv").open("w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=list(data["pages"][0]))
+        writer = csv.DictWriter(f, fieldnames=list(data["pages"][0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(data["pages"])
     lines = ["# 全书结构与页码", "", "页码均从 1 开始。物理页见 `page-map.csv`；印刷页为该页实际编号或按相邻页推定。章前的章内目录页计入该章。同页开始的相邻小节共享该物理页，提取后须按实际标题边界裁分；逐页映射的 `unit` 用 `|` 列出两个单元。",

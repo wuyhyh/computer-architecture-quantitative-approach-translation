@@ -93,6 +93,14 @@ terms:
   instruction-level parallelism: 指令级并行
   thread-level parallelism: 线程级并行
   data-level parallelism: 数据级并行
+  data parallel algorithm: 数据并行算法
+  vector architecture: 向量体系结构
+  SIMD instruction set extension: SIMD 指令集扩展
+  multimedia SIMD extension: 多媒体 SIMD 扩展
+  packed double-precision: 打包双精度
+  tile: 片块
+  multiple instruction multiple data: 多指令多数据
+  heterogeneous architecture: 异构体系结构
   request-level parallelism: 请求级并行
   task-level parallelism: 任务级并行
   single instruction stream single data stream: 单指令流、单数据流
@@ -131,6 +139,31 @@ terms:
   static issue: 静态发射
   functional unit: 功能单元
   strip mining: 分段开采
+  arithmetic intensity: 算术强度
+  affine index: 仿射下标
+  scalar expansion: 标量扩展
+  reduction: 归约
+  recurrence doubling: 递推倍增
+  partial sums: 部分和
+  Roofline model: Roofline 模型
+  ridge point: 脊点
+  peak memory bandwidth: 峰值存储器带宽
+  bookkeeping code: 辅助管理代码
+  SIMD lane: SIMD 通道
+  single instruction multiple thread: 单指令多线程
+  Thread Block: 线程块
+  Grid: 网格
+  Warp: 线程束
+  Streaming Multiprocessor: 流式多处理器
+  global memory: 全局存储器
+  shared memory: 共享存储器
+  thread block scheduler: 线程块调度器
+  address coalescing unit: 地址合并单元
+  branch divergence: 分支分歧
+  branch synchronization stack: 分支同步栈
+  private memory: 私有存储器
+  GPU Memory: GPU 存储器
+  memory coalescing: 存储器访问合并
   instruction bundle: 指令束
   physical register: 物理寄存器
   architectural register: 体系结构寄存器
@@ -153,6 +186,7 @@ terms:
   memory hierarchy: 存储层次结构
   inclusion property: 包含性
   high bandwidth memory: 高带宽存储器
+  banked memory: 按存储体组织的存储器
   static random-access memory: 静态随机存取存储器
   memory bank: 存储体
   memory rank: 存储器排
@@ -227,6 +261,35 @@ terms:
   atomic operation: 原子操作
   vector processor: 向量处理器
   vectorization: 向量化
+  vector register: 向量寄存器
+  vector register file: 向量寄存器堆
+  vector functional unit: 向量功能单元
+  vector lane: 向量通道
+  initiation rate: 启动速率
+  chaining: 链式执行
+  flexible chaining: 灵活链式执行
+  convoy: 指令车队
+  chime: 钟鸣
+  loop-carried dependence: 循环携带相关
+  vector load/store unit: 向量加载／存储单元
+  maximum vector length: 最大向量长度
+  standard element width: 标准元素宽度
+  length multiplier: 长度倍数
+  dynamic register typing: 动态寄存器类型
+  predicate register: 谓词寄存器
+  vector mask: 向量掩码
+  IF-conversion: IF 转换
+  memory bank conflict: 存储体冲突
+  stride: 步长
+  nonunit stride: 非单位步长
+  row-major order: 行主序
+  column-major order: 列主序
+  sparse matrix: 稀疏矩阵
+  dense vector: 稠密向量
+  strided load: 跨步加载
+  indexed load: 索引加载
+  gather: 聚集
+  scatter: 散播
   SIMD: 单指令多数据
   GPU: 图形处理器
   warp: 线程束

@@ -398,7 +398,7 @@
       "parent": "3",
       "title": "Introduction",
       "start": 193,
-      "end": 201
+      "end": 200
     },
     {
       "id": "3.2",
@@ -406,7 +406,7 @@
       "parent": "3",
       "title": "Basic Compiler Techniques for Exposing ILP",
       "start": 201,
-      "end": 207
+      "end": 206
     },
     {
       "id": "3.3",
@@ -414,7 +414,7 @@
       "parent": "3",
       "title": "Key ILP Concepts in Modern Superscalar Processors",
       "start": 207,
-      "end": 215
+      "end": 214
     },
     {
       "id": "3.4",
@@ -438,7 +438,7 @@
       "parent": "3",
       "title": "Overcoming Data Hazards with Dynamic Scheduling",
       "start": 238,
-      "end": 247
+      "end": 246
     },
     {
       "id": "3.7",
@@ -446,7 +446,7 @@
       "parent": "3",
       "title": "Overcoming Memory Dependences with Dynamic Disambiguation",
       "start": 247,
-      "end": 251
+      "end": 250
     },
     {
       "id": "3.8",
@@ -454,7 +454,7 @@
       "parent": "3",
       "title": "Advanced Issues in Modern Superscalar Processors",
       "start": 251,
-      "end": 257
+      "end": 256
     },
     {
       "id": "3.9",
@@ -462,7 +462,7 @@
       "parent": "3",
       "title": "Exploiting ILP Using Multiple Issue and Static Scheduling",
       "start": 257,
-      "end": 261
+      "end": 260
     },
     {
       "id": "3.10",
@@ -470,7 +470,7 @@
       "parent": "3",
       "title": "Cross-Cutting Issues",
       "start": 261,
-      "end": 263
+      "end": 262
     },
     {
       "id": "3.11",
@@ -478,7 +478,7 @@
       "parent": "3",
       "title": "Multithreading: Exploiting Thread-Level Parallelism to Improve Single Core Throughput",
       "start": 263,
-      "end": 270
+      "end": 269
     },
     {
       "id": "3.12",
@@ -486,7 +486,7 @@
       "parent": "3",
       "title": "Microarchitecture Side-Channel Attacks",
       "start": 270,
-      "end": 273
+      "end": 272
     },
     {
       "id": "3.13",
@@ -494,7 +494,7 @@
       "parent": "3",
       "title": "Putting It All Together: The Arm Cortex-A53 and the Intel Golden Cove Processors",
       "start": 273,
-      "end": 283
+      "end": 282
     },
     {
       "id": "3.14",
@@ -502,7 +502,7 @@
       "parent": "3",
       "title": "Fallacies and Pitfalls",
       "start": 283,
-      "end": 290
+      "end": 289
     },
     {
       "id": "3.15",
@@ -533,7 +533,7 @@
       "parent": "4",
       "title": "Introduction",
       "start": 305,
-      "end": 305
+      "end": 306
     },
     {
       "id": "4.2",
@@ -541,7 +541,7 @@
       "parent": "4",
       "title": "Vector Architecture",
       "start": 306,
-      "end": 325
+      "end": 326
     },
     {
       "id": "4.3",
@@ -549,7 +549,7 @@
       "parent": "4",
       "title": "SIMD Instruction Set Extensions for Multimedia",
       "start": 326,
-      "end": 334
+      "end": 335
     },
     {
       "id": "4.4",
@@ -557,7 +557,7 @@
       "parent": "4",
       "title": "Graphics Processing Units",
       "start": 335,
-      "end": 363
+      "end": 366
     },
     {
       "id": "4.5",
@@ -565,7 +565,7 @@
       "parent": "4",
       "title": "Detecting and Enhancing Loop-Level Parallelism",
       "start": 364,
-      "end": 372
+      "end": 373
     },
     {
       "id": "4.6",
@@ -573,7 +573,7 @@
       "parent": "4",
       "title": "Cross-Cutting Issues",
       "start": 373,
-      "end": 373
+      "end": 374
     },
     {
       "id": "4.7",
@@ -581,7 +581,7 @@
       "parent": "4",
       "title": "Putting It All Together: Embedded Versus Server GPUs and Tesla Versus Core i7",
       "start": 374,
-      "end": 382
+      "end": 383
     },
     {
       "id": "4.8",
@@ -589,7 +589,7 @@
       "parent": "4",
       "title": "Fallacies and Pitfalls",
       "start": 383,
-      "end": 384
+      "end": 385
     },
     {
       "id": "4.9",
@@ -597,7 +597,7 @@
       "parent": "4",
       "title": "Concluding Remarks",
       "start": 385,
-      "end": 385
+      "end": 386
     },
     {
       "id": "4.10",

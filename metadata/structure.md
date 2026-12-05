@@ -61,32 +61,32 @@
 | 2.8 | Concluding Remarks: Looking Ahead | 173–175 | 156 |
 | 2.9 | Historical Perspectives and References | 175–190 | 158 |
 | 3.open | Instruction-Level Parallelism and Its Exploitation — opening and contents | 191–192 | 无 |
-| 3.1 | Introduction | 193–201 | 176 |
-| 3.2 | Basic Compiler Techniques for Exposing ILP | 201–207 | 184 |
-| 3.3 | Key ILP Concepts in Modern Superscalar Processors | 207–215 | 190 |
+| 3.1 | Introduction | 193–200 | 176 |
+| 3.2 | Basic Compiler Techniques for Exposing ILP | 201–206 | 184 |
+| 3.3 | Key ILP Concepts in Modern Superscalar Processors | 207–214 | 190 |
 | 3.4 | Reducing Branch Costs with Advanced Branch Prediction | 215–231 | 198 |
 | 3.5 | Overcoming Name Dependences with Register Renaming | 232–237 | 215 |
-| 3.6 | Overcoming Data Hazards with Dynamic Scheduling | 238–247 | 221 |
-| 3.7 | Overcoming Memory Dependences with Dynamic Disambiguation | 247–251 | 230 |
-| 3.8 | Advanced Issues in Modern Superscalar Processors | 251–257 | 234 |
-| 3.9 | Exploiting ILP Using Multiple Issue and Static Scheduling | 257–261 | 240 |
-| 3.10 | Cross-Cutting Issues | 261–263 | 244 |
-| 3.11 | Multithreading: Exploiting Thread-Level Parallelism to Improve Single Core Throughput | 263–270 | 246 |
-| 3.12 | Microarchitecture Side-Channel Attacks | 270–273 | 253 |
-| 3.13 | Putting It All Together: The Arm Cortex-A53 and the Intel Golden Cove Processors | 273–283 | 256 |
-| 3.14 | Fallacies and Pitfalls | 283–290 | 266 |
+| 3.6 | Overcoming Data Hazards with Dynamic Scheduling | 238–246 | 221 |
+| 3.7 | Overcoming Memory Dependences with Dynamic Disambiguation | 247–250 | 230 |
+| 3.8 | Advanced Issues in Modern Superscalar Processors | 251–256 | 234 |
+| 3.9 | Exploiting ILP Using Multiple Issue and Static Scheduling | 257–260 | 240 |
+| 3.10 | Cross-Cutting Issues | 261–262 | 244 |
+| 3.11 | Multithreading: Exploiting Thread-Level Parallelism to Improve Single Core Throughput | 263–269 | 246 |
+| 3.12 | Microarchitecture Side-Channel Attacks | 270–272 | 253 |
+| 3.13 | Putting It All Together: The Arm Cortex-A53 and the Intel Golden Cove Processors | 273–282 | 256 |
+| 3.14 | Fallacies and Pitfalls | 283–289 | 266 |
 | 3.15 | Concluding Remarks | 290–291 | 273 |
 | 3.16 | Historical Perspective and References | 292–302 | 275 |
 | 4.open | Data-Level Parallelism in Vector, SIMD, and GPU Architectures — opening and contents | 303–304 | 无 |
-| 4.1 | Introduction | 305–305 | 288 |
-| 4.2 | Vector Architecture | 306–325 | 289 |
-| 4.3 | SIMD Instruction Set Extensions for Multimedia | 326–334 | 309 |
-| 4.4 | Graphics Processing Units | 335–363 | 318 |
-| 4.5 | Detecting and Enhancing Loop-Level Parallelism | 364–372 | 347 |
-| 4.6 | Cross-Cutting Issues | 373–373 | 356 |
-| 4.7 | Putting It All Together: Embedded Versus Server GPUs and Tesla Versus Core i7 | 374–382 | 357 |
-| 4.8 | Fallacies and Pitfalls | 383–384 | 366 |
-| 4.9 | Concluding Remarks | 385–385 | 368 |
+| 4.1 | Introduction | 305–306 | 288 |
+| 4.2 | Vector Architecture | 306–326 | 289 |
+| 4.3 | SIMD Instruction Set Extensions for Multimedia | 326–335 | 309 |
+| 4.4 | Graphics Processing Units | 335–366 | 318 |
+| 4.5 | Detecting and Enhancing Loop-Level Parallelism | 364–373 | 347 |
+| 4.6 | Cross-Cutting Issues | 373–374 | 356 |
+| 4.7 | Putting It All Together: Embedded Versus Server GPUs and Tesla Versus Core i7 | 374–383 | 357 |
+| 4.8 | Fallacies and Pitfalls | 383–385 | 366 |
+| 4.9 | Concluding Remarks | 385–386 | 368 |
 | 4.10 | Historical Perspective and References | 386–394 | 369 |
 | 5.open | Thread-Level Parallelism — opening and contents | 395–396 | 无 |
 | 5.1 | Introduction | 397–404 | 380 |

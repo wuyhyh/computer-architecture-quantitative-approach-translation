@@ -2,7 +2,7 @@
 *.[Pp][Dd][Ff]
 /source/units/
 /translation/units/
-# /translation/chapter-1.md
+/translation/chapter-*.md
 /assets/extracted/
 /assets/pages/
 
