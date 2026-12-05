@@ -255,10 +255,47 @@ terms:
   page fault: 缺页异常
   cache coherence: 缓存一致性
   memory consistency: 内存一致性
+  memory consistency model: 内存一致性模型
+  sequential consistency: 顺序一致性
+  release consistency: 释放一致性
+  total store order: 全存储顺序
+  memory coherency: 共享内存的缓存一致性
+  uniform memory access: 统一内存访问
+  nonuniform memory access: 非均匀内存访问
+  distributed shared memory: 分布式共享内存
+  parallel processing: 并行处理
+  multiprogramming: 多道程序设计
+  grain size: 粒度
+  write serialization: 写入串行化
+  write invalidate protocol: 写入失效协议
+  write update protocol: 写入更新协议
+  write broadcast protocol: 写入广播协议
+  directory-based protocol: 基于目录的协议
+  snooping protocol: 监听协议
+  cache coherence protocol: 缓存一致性协议
+  true sharing miss: 真共享缺失
+  false sharing: 伪共享
+  false sharing miss: 伪共享缺失
+  coherence miss: 一致性缺失
+  upgrade miss: 升级缺失
+  transient state: 瞬态状态
+  atomicity: 原子性
+  serializability: 可串行化
+  modified state: 已修改状态
+  exclusive state: 独占状态
+  owned state: 拥有状态
   snooping: 监听
   directory: 目录
   synchronization: 同步
   atomic operation: 原子操作
+  spin lock: 自旋锁
+  load linked: 保留加载
+  store conditional: 条件存储
+  compare-and-swap: 比较并交换
+  replacement hint: 替换提示
+  write-once protocol: 一次写入协议
+  trace-driven simulation: 迹线驱动模拟
+  execution-driven simulation: 执行驱动模拟
   vector processor: 向量处理器
   vectorization: 向量化
   vector register: 向量寄存器

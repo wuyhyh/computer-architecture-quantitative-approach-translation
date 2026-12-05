@@ -89,18 +89,22 @@
 | 4.9 | Concluding Remarks | 385–386 | 368 |
 | 4.10 | Historical Perspective and References | 386–394 | 369 |
 | 5.open | Thread-Level Parallelism — opening and contents | 395–396 | 无 |
-| 5.1 | Introduction | 397–404 | 380 |
-| 5.2 | Multiprocessor Cache Coherence | 405–408 | 388 |
-| 5.3 | Maintaining Cache Coherence with Snooping | 409–426 | 392 |
-| 5.4 | Maintaining Cache Coherence with Directories | 427–439 | 410 |
-| 5.5 | Synchronization: The Basics | 440–444 | 423 |
-| 5.6 | Models of Memory Consistency: An Introduction | 445–449 | 428 |
-| 5.7 | Cross-Cutting Issues | 450–452 | 433 |
-| 5.8 | Putting It All Together: Multicore Processors and Their Performance | 453–459 | 436 |
-| 5.9 | Fallacies and Pitfalls | 460–465 | 443 |
-| 5.10 | The Future of Multicore Scaling | 466–468 | 449 |
-| 5.11 | Concluding Remarks | 469–469 | 452 |
-| 5.12 | Historical Perspectives and References | 470–484 | 453 |
+| 5.1 | Introduction | 397–405；405 页在 5.2 标题前结束 | 380 |
+| 5.2 | Multiprocessor Cache Coherence | 405–409；409 页在 5.3 标题前结束 | 388 |
+| 5.3 | Maintaining Cache Coherence with Snooping | 409–427；427 页在 5.4 标题前结束 | 392 |
+| 5.4 | Maintaining Cache Coherence with Directories | 427–440；440 页在 5.5 标题前结束 | 410 |
+| 5.5 | Synchronization: The Basics | 440–445；445 页在 5.6 标题前结束 | 423 |
+| 5.6 | Models of Memory Consistency: An Introduction | 445–450；450 页在 5.7 标题前结束 | 428 |
+| 5.7 | Cross-Cutting Issues | 450–453；453 页在 5.8 标题前结束（图 5.24 浮至标题后） | 433 |
+| 5.8 | Putting It All Together: Multicore Processors and Their Performance | 453–460；460 页在 5.9 标题前结束 | 436 |
+| 5.9 | Fallacies and Pitfalls | 460–466；466 页在 5.10 标题前结束 | 443 |
+| 5.10 | The Future of Multicore Scaling | 466–469；469 页在 5.11 标题前结束 | 449 |
+| 5.11 | Concluding Remarks | 469–470；470 页在 5.12 标题前结束 | 452 |
+| 5.12 | Historical Perspectives and References | 470；与案例 1 共享物理页 | 453 |
+| 5.case1 | Amr Zaky 案例研究 1 与习题 5.1–5.9 | 470–475；475 页在案例 2 标题前结束 | 453 |
+| 5.case2 | Amr Zaky 案例研究 2 与习题 5.10–5.15 | 475–478；478 页在案例 3 标题前结束 | 458 |
+| 5.case3 | Amr Zaky 案例研究 3 与习题 5.16–5.21 | 478–480；480 页在通用习题标题前结束 | 461 |
+| 5.exercises | 通用习题 5.22–5.36 | 480–484 | 463 |
 | 6.open | Warehouse-Scale Architectures for Utility Computing — opening and contents | 485–486 | 无 |
 | 6.1 | Introduction | 487–491 | 470 |
 | 6.2 | Cloud Computing: The Return of Utility Computing | 492–500 | 475 |

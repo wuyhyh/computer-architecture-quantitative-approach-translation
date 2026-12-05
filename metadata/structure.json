@@ -620,7 +620,7 @@
       "parent": "5",
       "title": "Introduction",
       "start": 397,
-      "end": 404
+      "end": 405
     },
     {
       "id": "5.2",
@@ -628,7 +628,7 @@
       "parent": "5",
       "title": "Multiprocessor Cache Coherence",
       "start": 405,
-      "end": 408
+      "end": 409
     },
     {
       "id": "5.3",
@@ -636,7 +636,7 @@
       "parent": "5",
       "title": "Maintaining Cache Coherence with Snooping",
       "start": 409,
-      "end": 426
+      "end": 427
     },
     {
       "id": "5.4",
@@ -644,7 +644,7 @@
       "parent": "5",
       "title": "Maintaining Cache Coherence with Directories",
       "start": 427,
-      "end": 439
+      "end": 440
     },
     {
       "id": "5.5",
@@ -652,7 +652,7 @@
       "parent": "5",
       "title": "Synchronization: The Basics",
       "start": 440,
-      "end": 444
+      "end": 445
     },
     {
       "id": "5.6",
@@ -660,7 +660,7 @@
       "parent": "5",
       "title": "Models of Memory Consistency: An Introduction",
       "start": 445,
-      "end": 449
+      "end": 450
     },
     {
       "id": "5.7",
@@ -668,7 +668,7 @@
       "parent": "5",
       "title": "Cross-Cutting Issues",
       "start": 450,
-      "end": 452
+      "end": 453
     },
     {
       "id": "5.8",
@@ -676,7 +676,7 @@
       "parent": "5",
       "title": "Putting It All Together: Multicore Processors and Their Performance",
       "start": 453,
-      "end": 459
+      "end": 460
     },
     {
       "id": "5.9",
@@ -684,7 +684,7 @@
       "parent": "5",
       "title": "Fallacies and Pitfalls",
       "start": 460,
-      "end": 465
+      "end": 466
     },
     {
       "id": "5.10",
@@ -692,7 +692,7 @@
       "parent": "5",
       "title": "The Future of Multicore Scaling",
       "start": 466,
-      "end": 468
+      "end": 469
     },
     {
       "id": "5.11",
@@ -700,7 +700,7 @@
       "parent": "5",
       "title": "Concluding Remarks",
       "start": 469,
-      "end": 469
+      "end": 470
     },
     {
       "id": "5.12",
@@ -708,6 +708,34 @@
       "parent": "5",
       "title": "Historical Perspectives and References",
       "start": 470,
+      "end": 470
+    },
+    {
+      "id": "5.case1",
+      "parent": "5",
+      "title": "Case Study 1: Single Chip Multicore Multiprocessor",
+      "start": 470,
+      "end": 475
+    },
+    {
+      "id": "5.case2",
+      "parent": "5",
+      "title": "Case Study 2: Simple Directory-Based Coherence",
+      "start": 475,
+      "end": 478
+    },
+    {
+      "id": "5.case3",
+      "parent": "5",
+      "title": "Case Study 3: Memory Consistency",
+      "start": 478,
+      "end": 480
+    },
+    {
+      "id": "5.exercises",
+      "parent": "5",
+      "title": "Exercises 5.22–5.36",
+      "start": 480,
       "end": 484
     },
     {
