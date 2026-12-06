@@ -1,8 +1,8 @@
 # 《Computer Architecture: A Quantitative Approach》第 7 版中文翻译工程
 
-个人学习用的忠实中文翻译工程。第 1–4 章已完成；按用户要求，第 4 章完成后暂停，未开始第 5 章。第 1 章 1.1、1.2 的首次试译已通过人工验收。原书为 John L. Hennessy、David A. Patterson、Christos Kozyrakis 所著，Morgan Kaufmann / Elsevier，ISBN 978-0-443-15406-5。本地 PDF 为 1563 个物理页。
+个人学习用的忠实中文翻译工程。第 1–6 章已完成；按用户要求，第 6 章完成后停止，未开始第 7 章。第 1 章 1.1、1.2 的首次试译已通过人工验收。原书为 John L. Hennessy、David A. Patterson、Christos Kozyrakis 所著，Morgan Kaufmann / Elsevier，ISBN 978-0-443-15406-5。本地 PDF 为 1563 个物理页。
 
-第 1–4 章完整译文分别位于 `translation/chapter-1.md` 至 `translation/chapter-4.md`；当前状态见 [PROGRESS.md](PROGRESS.md)。源文与分节译文位于 `source/units/`、`translation/units/`；第 4 章完成记录见 [章节报告](reports/chapter-4-completion.md)。
+第 1–6 章完整译文分别位于 `translation/chapter-1.md` 至 `translation/chapter-6.md`；当前状态见 [PROGRESS.md](PROGRESS.md)。源文与分节译文位于 `source/units/`、`translation/units/`；第 6 章完成记录见 [章节报告](reports/chapter-6-completion.md)。
 
 ## 从这里恢复工作
 

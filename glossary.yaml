@@ -336,6 +336,68 @@ terms:
   tensor processing unit: 张量处理单元
   neural processing unit: 神经网络处理单元
   warehouse-scale computer: 仓库规模计算机
+  warehouse-scale architecture: 仓库规模体系结构
+  utility computing: 公用事业计算
+  cost associativity: 成本结合性
+  infrastructure as a service: 基础设施即服务
+  platform as a service: 平台即服务
+  function as a service: 函数即服务
+  bare-metal cloud: 裸金属云
+  serverless computing: 无服务器计算
+  cloud multitenancy: 云端多租户环境
+  trusted execution environment: 可信执行环境
+  hardware enclave: 硬件安全区
+  confidential computing: 机密计算
+  eventual consistency: 最终一致性
+  remote procedure call: 远程过程调用
+  spot instance: 竞价实例
+  hitless upgrade: 无中断升级
+  thin client: 瘦客户端
+  software-as-a-service: 软件即服务
+  high-performance computing: 高性能计算
+  distributed storage: 分布式存储
+  Compute Express Link: 计算快速链路
+  memory disaggregation: 内存资源分离
+  just a bunch of disks: 简单磁盘簇
+  head node: 前端节点
+  erasure coding: 纠删码
+  Reed-Solomon code: 里德—所罗门码
+  bisection bandwidth: 对剖带宽
+  oversubscription ratio: 超额订阅比
+  crossbar switch: 纵横交换机
+  top-of-the-rack switch: 机架顶部交换机
+  leaf switch: 叶交换机
+  spine switch: 脊交换机
+  aggregation block: 汇聚交换机组
+  optical circuit switch: 光电路交换机
+  microelectromechanical system: 微机电系统
+  control plane: 控制平面
+  remote direct memory access: 远程直接内存访问
+  cut-through latency: 直通转发延迟
+  key-value store: 键值存储
+  sharding: 分片
+  stateless offload: 无状态卸载
+  interrupt moderation: 中断调节
+  receive side scaling: 接收端扩展
+  data direct I/O: 数据直接 I/O
+  header splitting: 首部分离
+  zero-copy networking: 零拷贝网络通信
+  Flash translation layer: 闪存转换层
+  logical block address: 逻辑块地址
+  single-root I/O virtualization: 单根 I/O 虚拟化
+  physical function: 物理功能
+  virtual function: 虚拟功能
+  power utilization effectiveness: 电力利用效率
+  power usage effectiveness: 电力使用效率
+  power distribution unit: 配电单元
+  computer room air conditioning: 计算机房空调
+  cold aisle: 冷通道
+  hot aisle: 热通道
+  air economization: 空气自然冷却
+  water economization: 水侧自然冷却
+  data sovereignty: 数据主权
+  uninterruptible power supply: 不间断电源
+  checkpoint and restore: 检查点与恢复
   embedded computer: 嵌入式计算机
   Internet of Things: 物联网
   personal mobile device: 个人移动设备
@@ -352,6 +414,26 @@ terms:
   total cost of ownership: 总拥有成本
   scalability: 可扩展性
   energy proportionality: 能耗比例性
+  power stranding: 供电容量闲置
+  stranded power: 闲置供电容量
+  coefficient of performance: 性能系数
+  computer room air conditioning: 计算机房空调
+  server consolidation: 服务器整合
+  true PUE: 真实 PUE
+  total PUE: 总 PUE
+  server PUE: 服务器 PUE
+  eventual consistency: 最终一致性
+  containerization: 容器化
+  error-correcting code: 纠错码
+  Nitro Controller: Nitro 控制器
+  Elastic Network Adapter: 弹性网络适配器
+  Elastic Fabric Adapter: 弹性网络结构适配器
+  Elastic Block Storage: 弹性块存储
+  hardware root of trust: 硬件信任根
+  remote attestation: 远程证明
+  chain of trust: 信任链
+  embodied carbon emissions: 制造过程中的碳排放
+  bisection bandwidth: 对分带宽
   dependability: 可依赖性
   security: 安全性
   row hammer: 行锤击
@@ -370,6 +452,20 @@ terms:
   cloud computing: 云计算
   virtualization: 虚拟化
   hypervisor: 虚拟机监控器
+  virtual machine monitor: 虚拟机监控器
+  guest virtual memory: 客户虚拟内存
+  guest physical memory: 客户物理内存
+  host physical memory: 主机物理内存
+  shadow page table: 影子页表
+  extended page table: 扩展页表
+  page table walker: 页表遍历器
+  memory-mapped I/O: 内存映射 I/O
+  DMA remapping: DMA 重映射
+  interrupt remapping: 中断重映射
+  posted interrupt: 投递中断
+  paravirtualization: 半虚拟化
+  live migration: 实时迁移
+  mode compression: 模式压缩
   chiplet: 小芯片
   interconnection network: 互连网络
   topology: 拓扑
@@ -427,4 +523,12 @@ terms:
   register lifetime: 寄存器生存期
   compressed sparse row: 压缩稀疏行
   Newton-Raphson iteration: 牛顿—拉夫森迭代
+  power provisioning: 供电容量配置
+  power oversubscription: 电力超额配置
+  right sizing: 资源适配
+  autoscaling: 自动扩缩容
+  interference-aware scheduling: 干扰感知调度
+  resource harvesting: 资源回收利用
+  tail tolerant: 尾部容忍
+  energy proportionality: 能耗比例性
 

@@ -106,16 +106,16 @@
 | 5.case3 | Amr Zaky 案例研究 3 与习题 5.16–5.21 | 478–480；480 页在通用习题标题前结束 | 461 |
 | 5.exercises | 通用习题 5.22–5.36 | 480–484 | 463 |
 | 6.open | Warehouse-Scale Architectures for Utility Computing — opening and contents | 485–486 | 无 |
-| 6.1 | Introduction | 487–491 | 470 |
-| 6.2 | Cloud Computing: The Return of Utility Computing | 492–500 | 475 |
-| 6.3 | Hardware Support for Virtualization | 501–512 | 484 |
-| 6.4 | Computer Architecture of Warehouse-Scale Computers | 513–533 | 496 |
-| 6.5 | The Architecture of High-Performance I/O Devices | 534–540 | 517 |
-| 6.6 | WSC Power Distribution and Cooling | 541–547 | 524 |
-| 6.7 | The Cost and Efficiency of Warehouse-scale Computing | 548–556 | 531 |
-| 6.8 | Putting It All Together: Custom Silicon in the AWS Cloud | 557–569 | 540 |
-| 6.9a | Fallacies and Pitfalls | 570–573 | 553 |
-| 6.9b | Concluding Remarks | 574–574 | 557 |
+| 6.1 | Introduction | 487–492；492 页在 6.2 标题前结束 | 470 |
+| 6.2 | Cloud Computing: The Return of Utility Computing | 492–501；501 页在 6.3 标题前结束 | 475 |
+| 6.3 | Hardware Support for Virtualization | 501–513；513 页在 6.4 标题前结束 | 484 |
+| 6.4 | Computer Architecture of Warehouse-Scale Computers | 513–534；534 页在 6.5 标题前结束 | 496 |
+| 6.5 | The Architecture of High-Performance I/O Devices | 534–541；541 页在 6.6 标题前结束 | 517 |
+| 6.6 | WSC Power Distribution and Cooling | 541–548；541 页在 6.5 正文后开始，548 页在 6.7 标题前结束 | 524 |
+| 6.7 | The Cost and Efficiency of Warehouse-scale Computing | 548–557；557 页在 6.8 标题前结束 | 531 |
+| 6.8 | Putting It All Together: Custom Silicon in the AWS Cloud | 557–570；557 页在 6.7 正文后开始，570 页在 6.9a 标题前结束 | 540 |
+| 6.9a | Fallacies and Pitfalls | 570–574；570 页在 6.8 正文后开始，574 页在 6.9b 标题前结束 | 553 |
+| 6.9b | Concluding Remarks | 574–575；575 页在 6.10 标题前结束 | 557 |
 | 6.10 | Historical Perspectives and References | 575–600 | 558 |
 | 7.open | Domain-Specific Architectures — opening and contents | 601–602 | 无 |
 | 7.1 | Introduction | 603–604 | 586 |

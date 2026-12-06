@@ -751,7 +751,7 @@
       "parent": "6",
       "title": "Introduction",
       "start": 487,
-      "end": 491
+      "end": 492
     },
     {
       "id": "6.2",
@@ -759,7 +759,7 @@
       "parent": "6",
       "title": "Cloud Computing: The Return of Utility Computing",
       "start": 492,
-      "end": 500
+      "end": 501
     },
     {
       "id": "6.3",
@@ -767,7 +767,7 @@
       "parent": "6",
       "title": "Hardware Support for Virtualization",
       "start": 501,
-      "end": 512
+      "end": 513
     },
     {
       "id": "6.4",
@@ -775,7 +775,7 @@
       "parent": "6",
       "title": "Computer Architecture of Warehouse-Scale Computers",
       "start": 513,
-      "end": 533
+      "end": 534
     },
     {
       "id": "6.5",
@@ -783,7 +783,7 @@
       "parent": "6",
       "title": "The Architecture of High-Performance I/O Devices",
       "start": 534,
-      "end": 540
+      "end": 541
     },
     {
       "id": "6.6",
@@ -791,7 +791,7 @@
       "parent": "6",
       "title": "WSC Power Distribution and Cooling",
       "start": 541,
-      "end": 547
+      "end": 548
     },
     {
       "id": "6.7",
@@ -799,7 +799,7 @@
       "parent": "6",
       "title": "The Cost and Efficiency of Warehouse-scale Computing",
       "start": 548,
-      "end": 556
+      "end": 557
     },
     {
       "id": "6.8",
@@ -807,7 +807,7 @@
       "parent": "6",
       "title": "Putting It All Together: Custom Silicon in the AWS Cloud",
       "start": 557,
-      "end": 569
+      "end": 570
     },
     {
       "id": "6.9a",
@@ -815,7 +815,7 @@
       "parent": "6",
       "title": "Fallacies and Pitfalls",
       "start": 570,
-      "end": 573
+      "end": 574
     },
     {
       "id": "6.9b",
@@ -823,7 +823,7 @@
       "parent": "6",
       "title": "Concluding Remarks",
       "start": 574,
-      "end": 574
+      "end": 575
     },
     {
       "id": "6.10",
