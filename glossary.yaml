@@ -332,6 +332,35 @@ terms:
   warp: 线程束
   thread block: 线程块
   domain-specific architecture: 领域专用体系结构
+  deep neural network: 深度神经网络
+  silicon efficiency: 硅面积效率
+  area efficiency: 面积效率
+  scratchpad memory: 暂存存储器
+  multiply-accumulator: 乘加单元
+  tightly coupled memory: 紧耦合存储器
+  activation: 激活值
+  inference: 推理
+  convolutional neural network: 卷积神经网络
+  multilayer perceptron: 多层感知机
+  rectified linear unit: 修正线性单元
+  recurrent neural network: 循环神经网络
+  large language model: 大语言模型
+  feature map: 特征图
+  operational intensity: 运算强度
+  stencil computation: 模板计算
+  self-attention: 自注意力机制
+  backpropagation: 反向传播
+  stochastic gradient descent: 随机梯度下降
+  long short-term memory: 长短期记忆
+  batch: 批次
+  minibatch: 小批次
+  quantization: 量化
+  systolic array: 脉动阵列
+  systolic execution: 脉动式执行
+  matrix multiply unit: 矩阵乘法单元
+  tensor core: 张量核心
+  uncore: 非核心部分
+  peak performance: 理论峰值性能
   accelerator: 加速器
   tensor processing unit: 张量处理单元
   neural processing unit: 神经网络处理单元
@@ -362,7 +391,6 @@ terms:
   head node: 前端节点
   erasure coding: 纠删码
   Reed-Solomon code: 里德—所罗门码
-  bisection bandwidth: 对剖带宽
   oversubscription ratio: 超额订阅比
   crossbar switch: 纵横交换机
   top-of-the-rack switch: 机架顶部交换机

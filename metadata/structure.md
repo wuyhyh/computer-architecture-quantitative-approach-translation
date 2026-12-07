@@ -118,18 +118,35 @@
 | 6.9b | Concluding Remarks | 574–575；575 页在 6.10 标题前结束 | 557 |
 | 6.10 | Historical Perspectives and References | 575–600 | 558 |
 | 7.open | Domain-Specific Architectures — opening and contents | 601–602 | 无 |
-| 7.1 | Introduction | 603–604 | 586 |
-| 7.2 | Guidelines for DSAs | 605–606 | 588 |
-| 7.3 | Example Domain: Deep Neural Networks | 607–618 | 590 |
-| 7.4 | Google’s Tensor Processing Unit v4 and v4 lite, Data Center DNN Accelerators | 619–625 | 602 |
-| 7.5 | The NVIDIA A100 and T4 GPUs, Graphics, and DNN Accelerators for the Data Center | 626–632 | 609 |
-| 7.6 | Graphcore IPU Bow, a Data Center Accelerator for Training | 633–634 | 616 |
-| 7.7 | The Samsung Neural Processing Unit (NPU), a Smartphone Inference Accelerator | 635–637 | 618 |
-| 7.8 | Cross-Cutting Issues | 638–641 | 621 |
-| 7.9 | Putting It All Together: Comparing DNN Accelerators | 642–645 | 625 |
-| 7.10 | Fallacies and Pitfalls | 646–648 | 629 |
+| 7.1 | Introduction | 603–605；605 页在 7.2 标题前结束 | 586 |
+| 7.2 | Guidelines for DSAs | 605–608；607 页在 7.3 标题前结束，图 7.3 浮至 608 页 | 588 |
+| 7.3 | Example Domain: Deep Neural Networks | 607–619；619 页在 7.4 标题前结束 | 590 |
+| 7.3a | Example Domain: Deep Neural Networks — first physical-page segment | 607–609；609 页在下一段开始前结束 | 590 |
+| 7.3b | Example Domain: Deep Neural Networks — second physical-page segment | 609–611；609 页从人工神经元群段落开始 | 592 |
+| 7.3c | Example Domain: Deep Neural Networks — third physical-page segment | 612–613；612 页图 7.5，613 页图 7.6 | 595 |
+| 7.3d | Example Domain: Deep Neural Networks — fourth physical-page segment | 614–616；图 7.7–7.8、CNN 公式、RNN 与 Transformer | 597 |
+| 7.3e | Example Domain: Deep Neural Networks — final physical-page segment | 617–618；图 7.9–7.10、批次与量化 | 600 |
+| 7.3f | Example Domain: Deep Neural Networks — summary and shared boundary page | 619；在 7.4 标题前结束 | 602 |
+| 7.4 | Google’s Tensor Processing Unit v4 and v4 lite, Data Center DNN Accelerators | 619–626；626 页在 7.5 标题前结束 | 602 |
+| 7.4a | Google TPU v4 and v4 lite — first physical-page segment | 619–621；619 页在 7.3 小结后开始 | 602 |
+| 7.4b | Google TPU v4 and v4 lite — systolic array and die floor plan | 622–623；图 7.13–7.14 | 605 |
+| 7.4c | Google TPU v4 and v4 lite — ISA and design summary | 624–626；626 页在 7.5 标题前结束 | 607 |
+| 7.5 | The NVIDIA A100 and T4 GPUs, Graphics, and DNN Accelerators for the Data Center | 626–633；633 页在 7.6 标题前结束 | 609 |
+| 7.5a | NVIDIA A100 and T4 — opening and Volta tensor core | 626–628；626 页在 7.4 结束后开始 | 609 |
+| 7.5b | NVIDIA A100 and T4 — Tensor Core precision and sparsity | 628–630；图 7.16–7.17 | 611 |
+| 7.5c | NVIDIA A100 and T4 — specifications and design summary | 631–633；图 7.18–7.20，633 页在 7.6 标题前结束 | 614 |
+| 7.6 | Graphcore IPU Bow, a Data Center Accelerator for Training | 633–635；635 页在 7.7 标题前结束 | 616 |
+| 7.7 | The Samsung Neural Processing Unit (NPU), a Smartphone Inference Accelerator | 635–638；638 页在 7.8 标题前结束 | 618 |
+| 7.8 | Cross-Cutting Issues | 638–642；642 页在 7.9 标题前结束 | 621 |
+| 7.9 | Putting It All Together: Comparing DNN Accelerators | 642–646；646 页在 7.10 标题前结束 | 625 |
+| 7.10 | Fallacies and Pitfalls | 646–649；649 页在 7.11 标题前结束 | 629 |
 | 7.11 | Concluding Remarks | 649–649 | 632 |
 | 7.12 | Historical Perspectives and References | 650–666 | 633 |
+| 7.12a | Matrix Multiplication case study and exercises | 650–654；654 页在案例 2 标题前结束 | 633 |
+| 7.12b | Neural Network Layers case study and exercises | 654–659；659 页在案例 3 标题前结束 | 637 |
+| 7.12c | Numerical Representations case study and exercises | 659–662；662 页在案例 4 标题前结束 | 642 |
+| 7.12d | Speeds, Feeds, and Scale case study and exercises | 662–665；665 页在参考文献标题前结束 | 645 |
+| 7.12e | Chapter Seven references | 665–666 | 648 |
 | A.open | Instruction Set Principles — opening and contents | 667–668 | 无 |
 | A.1 | Introduction | 669–669 | A-2 |
 | A.2 | Classifying Instruction Set Architectures | 670–673 | A-3 |

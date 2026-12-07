@@ -846,7 +846,7 @@
       "parent": "7",
       "title": "Introduction",
       "start": 603,
-      "end": 604
+      "end": 605
     },
     {
       "id": "7.2",
@@ -854,7 +854,7 @@
       "parent": "7",
       "title": "Guidelines for DSAs",
       "start": 605,
-      "end": 606
+      "end": 608
     },
     {
       "id": "7.3",
@@ -862,7 +862,55 @@
       "parent": "7",
       "title": "Example Domain: Deep Neural Networks",
       "start": 607,
+      "end": 619
+    },
+    {
+      "id": "7.3a",
+      "printed_id": "7.3",
+      "parent": "7",
+      "title": "Example Domain: Deep Neural Networks — first physical-page segment",
+      "start": 607,
+      "end": 609
+    },
+    {
+      "id": "7.3b",
+      "printed_id": "7.3",
+      "parent": "7",
+      "title": "Example Domain: Deep Neural Networks — second physical-page segment",
+      "start": 609,
+      "end": 611
+    },
+    {
+      "id": "7.3c",
+      "printed_id": "7.3",
+      "parent": "7",
+      "title": "Example Domain: Deep Neural Networks — third physical-page segment",
+      "start": 612,
+      "end": 613
+    },
+    {
+      "id": "7.3d",
+      "printed_id": "7.3",
+      "parent": "7",
+      "title": "Example Domain: Deep Neural Networks — fourth physical-page segment",
+      "start": 614,
+      "end": 616
+    },
+    {
+      "id": "7.3e",
+      "printed_id": "7.3",
+      "parent": "7",
+      "title": "Example Domain: Deep Neural Networks — final physical-page segment",
+      "start": 617,
       "end": 618
+    },
+    {
+      "id": "7.3f",
+      "printed_id": "7.3",
+      "parent": "7",
+      "title": "Example Domain: Deep Neural Networks — summary and shared boundary page",
+      "start": 619,
+      "end": 619
     },
     {
       "id": "7.4",
@@ -870,7 +918,31 @@
       "parent": "7",
       "title": "Google’s Tensor Processing Unit v4 and v4 lite, Data Center DNN Accelerators",
       "start": 619,
-      "end": 625
+      "end": 626
+    },
+    {
+      "id": "7.4a",
+      "printed_id": "7.4",
+      "parent": "7",
+      "title": "Google TPU v4 and v4 lite — first physical-page segment",
+      "start": 619,
+      "end": 621
+    },
+    {
+      "id": "7.4b",
+      "printed_id": "7.4",
+      "parent": "7",
+      "title": "Google TPU v4 and v4 lite — systolic array and die floor plan",
+      "start": 622,
+      "end": 623
+    },
+    {
+      "id": "7.4c",
+      "printed_id": "7.4",
+      "parent": "7",
+      "title": "Google TPU v4 and v4 lite — ISA and design summary",
+      "start": 624,
+      "end": 626
     },
     {
       "id": "7.5",
@@ -878,7 +950,31 @@
       "parent": "7",
       "title": "The NVIDIA A100 and T4 GPUs, Graphics, and DNN Accelerators for the Data Center",
       "start": 626,
-      "end": 632
+      "end": 633
+    },
+    {
+      "id": "7.5a",
+      "printed_id": "7.5",
+      "parent": "7",
+      "title": "NVIDIA A100 and T4 — opening and Volta tensor core",
+      "start": 626,
+      "end": 628
+    },
+    {
+      "id": "7.5b",
+      "printed_id": "7.5",
+      "parent": "7",
+      "title": "NVIDIA A100 and T4 — Tensor Core precision and sparsity",
+      "start": 628,
+      "end": 630
+    },
+    {
+      "id": "7.5c",
+      "printed_id": "7.5",
+      "parent": "7",
+      "title": "NVIDIA A100 and T4 — specifications and design summary",
+      "start": 631,
+      "end": 633
     },
     {
       "id": "7.6",
@@ -886,7 +982,7 @@
       "parent": "7",
       "title": "Graphcore IPU Bow, a Data Center Accelerator for Training",
       "start": 633,
-      "end": 634
+      "end": 635
     },
     {
       "id": "7.7",
@@ -894,7 +990,7 @@
       "parent": "7",
       "title": "The Samsung Neural Processing Unit (NPU), a Smartphone Inference Accelerator",
       "start": 635,
-      "end": 637
+      "end": 638
     },
     {
       "id": "7.8",
@@ -902,7 +998,7 @@
       "parent": "7",
       "title": "Cross-Cutting Issues",
       "start": 638,
-      "end": 641
+      "end": 642
     },
     {
       "id": "7.9",
@@ -910,7 +1006,7 @@
       "parent": "7",
       "title": "Putting It All Together: Comparing DNN Accelerators",
       "start": 642,
-      "end": 645
+      "end": 646
     },
     {
       "id": "7.10",
@@ -918,7 +1014,7 @@
       "parent": "7",
       "title": "Fallacies and Pitfalls",
       "start": 646,
-      "end": 648
+      "end": 649
     },
     {
       "id": "7.11",
@@ -936,6 +1032,11 @@
       "start": 650,
       "end": 666
     },
+    {"id": "7.12a", "parent": "7.12", "title": "Matrix Multiplication case study and exercises", "start": 650, "end": 654},
+    {"id": "7.12b", "parent": "7.12", "title": "Neural Network Layers case study and exercises", "start": 654, "end": 659},
+    {"id": "7.12c", "parent": "7.12", "title": "Numerical Representations case study and exercises", "start": 659, "end": 662},
+    {"id": "7.12d", "parent": "7.12", "title": "Speeds Feeds and Scale case study and exercises", "start": 662, "end": 665},
+    {"id": "7.12e", "parent": "7.12", "title": "Chapter Seven references", "start": 665, "end": 666},
     {
       "id": "A.open",
       "parent": "A",
