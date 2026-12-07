@@ -1050,7 +1050,7 @@
       "parent": "A",
       "title": "Introduction",
       "start": 669,
-      "end": 669
+      "end": 670
     },
     {
       "id": "A.2",
@@ -1066,7 +1066,7 @@
       "parent": "A",
       "title": "Memory Addressing",
       "start": 674,
-      "end": 679
+      "end": 680
     },
     {
       "id": "A.4",
@@ -1074,7 +1074,7 @@
       "parent": "A",
       "title": "Type and Size of Operands",
       "start": 680,
-      "end": 681
+      "end": 682
     },
     {
       "id": "A.5",
@@ -1082,7 +1082,7 @@
       "parent": "A",
       "title": "Operations in the Instruction Set",
       "start": 682,
-      "end": 682
+      "end": 683
     },
     {
       "id": "A.6",
@@ -1090,7 +1090,7 @@
       "parent": "A",
       "title": "Instructions for Control Flow",
       "start": 683,
-      "end": 687
+      "end": 688
     },
     {
       "id": "A.7",
@@ -1098,7 +1098,7 @@
       "parent": "A",
       "title": "Encoding an Instruction Set",
       "start": 688,
-      "end": 690
+      "end": 691
     },
     {
       "id": "A.8",
@@ -1106,7 +1106,7 @@
       "parent": "A",
       "title": "Cross-Cutting Issues: The Role of Compilers",
       "start": 691,
-      "end": 699
+      "end": 700
     },
     {
       "id": "A.9",
@@ -1114,7 +1114,7 @@
       "parent": "A",
       "title": "Putting It All Together: The RISC-V Architecture",
       "start": 700,
-      "end": 708
+      "end": 709
     },
     {
       "id": "A.10",
@@ -1122,7 +1122,7 @@
       "parent": "A",
       "title": "Fallacies and Pitfalls",
       "start": 709,
-      "end": 712
+      "end": 713
     },
     {
       "id": "A.11",
@@ -1130,7 +1130,7 @@
       "parent": "A",
       "title": "Concluding Remarks",
       "start": 713,
-      "end": 713
+      "end": 714
     },
     {
       "id": "A.12",

@@ -24,6 +24,14 @@ terms:
   caller saved: 调用者保存
   callee saved: 被调用者保存
   instruction encoding: 指令编码
+  opcode: 操作码
+  address specifier: 地址说明符
+  hybrid instruction encoding: 混合式指令编码
+  orthogonal: 正交
+  graph coloring: 图着色
+  run-length encoding: 游程编码
+  instruction mix: 指令构成
+  cross-cutting issues: 共通问题
   microarchitecture: 微体系结构
   organization: 组织结构
   hardware implementation: 硬件实现

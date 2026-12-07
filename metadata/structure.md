@@ -148,17 +148,17 @@
 | 7.12d | Speeds, Feeds, and Scale case study and exercises | 662–665；665 页在参考文献标题前结束 | 645 |
 | 7.12e | Chapter Seven references | 665–666 | 648 |
 | A.open | Instruction Set Principles — opening and contents | 667–668 | 无 |
-| A.1 | Introduction | 669–669 | A-2 |
+| A.1 | Introduction | 669–670 | A-2 |
 | A.2 | Classifying Instruction Set Architectures | 670–673 | A-3 |
-| A.3 | Memory Addressing | 674–679 | A-7 |
-| A.4 | Type and Size of Operands | 680–681 | A-13 |
-| A.5 | Operations in the Instruction Set | 682–682 | A-15 |
-| A.6 | Instructions for Control Flow | 683–687 | A-16 |
-| A.7 | Encoding an Instruction Set | 688–690 | A-21 |
-| A.8 | Cross-Cutting Issues: The Role of Compilers | 691–699 | A-24 |
-| A.9 | Putting It All Together: The RISC-V Architecture | 700–708 | A-33 |
-| A.10 | Fallacies and Pitfalls | 709–712 | A-42 |
-| A.11 | Concluding Remarks | 713–713 | A-46 |
+| A.3 | Memory Addressing | 674–680 | A-7 |
+| A.4 | Type and Size of Operands | 680–682 | A-13 |
+| A.5 | Operations in the Instruction Set | 682–683 | A-15 |
+| A.6 | Instructions for Control Flow | 683–688 | A-16 |
+| A.7 | Encoding an Instruction Set | 688–691 | A-21 |
+| A.8 | Cross-Cutting Issues: The Role of Compilers | 691–700 | A-24 |
+| A.9 | Putting It All Together: The RISC-V Architecture | 700–709；709 页在 A.10 标题前结束 | A-33 |
+| A.10 | Fallacies and Pitfalls | 709–713；713 页在 A.11 标题前结束 | A-42 |
+| A.11 | Concluding Remarks | 713–714；714 页在 A.12 标题前结束 | A-46 |
 | A.12 | Historical Perspective and References | 714–722 | A-47 |
 | B.open | Review of Memory Hierarchy — opening and contents | 723–724 | 无 |
 | B.1 | Introduction | 725–737 | B-2 |

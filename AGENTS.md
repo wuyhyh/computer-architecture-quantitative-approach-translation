@@ -1,6 +1,6 @@
 # Codex 翻译协作规则
 
-1. 每次会话先读 `README.md`、`TRANSLATION_STANDARD.md`、`PROGRESS.md`、`glossary.yaml`、`metadata/pdf-findings.md` 和待处理部分的 `metadata/structure.md`；按 `PROGRESS.md` 的当前状态继续。第 1 章 1.1、1.2 已通过人工验收并正式采用。内部翻译单元完成后应立即继续下一个单元；任务完成边界以用户当前指定的章节范围为准。本次完成第 7 章后停止，不开始附录 A。
+1. 每次会话先读 `README.md`、`TRANSLATION_STANDARD.md`、`PROGRESS.md`、`glossary.yaml`、`metadata/pdf-findings.md` 和待处理部分的 `metadata/structure.md`；按 `PROGRESS.md` 的当前状态继续。第 1 章 1.1、1.2 已通过人工验收并正式采用。内部翻译单元完成后应立即继续下一个单元；任务完成边界以用户当前指定的章节或附录范围为准。本次完成整个附录 A 后停止，不开始附录 B。
 2. PDF 是唯一原文依据。`source/units/` 是可编辑的提取工作稿；先对照原页校正阅读顺序、公式、表格、图中文字及脚注，再翻译。任何自动提取都不能当作准确原文。
 3. 由当前 Codex 直接逐句翻译。只用确定性程序处理解析、资源、格式和结构审计；不调用外部翻译模型，不搭建多 Agent 或调度系统。
 4. 工作单元原则上按 `metadata/structure.md` 的 `.open` 与小节划分。太长时再以连续物理页段分割，并在 `PROGRESS.md` 记清边界。章内目录、案例、习题、附录、参考文献与索引均在覆盖范围内。附录 L 只有原 PDF 所给的在线地址，不补造正文。
