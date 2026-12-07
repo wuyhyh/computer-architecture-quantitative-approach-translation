@@ -261,6 +261,19 @@ terms:
   page table: 页表
   translation lookaside buffer: 转换检测缓冲区
   page fault: 缺页异常
+  page coloring: 页着色
+  synonym: 同义地址
+  alias: 别名
+  antialiasing: 消除别名
+  inverted page table: 倒排页表
+  page frame: 页框
+  internal fragmentation: 内部碎片
+  external fragmentation: 外部碎片
+  call gate: 调用门
+  descriptor privilege level: 描述符特权级
+  protection ID: 保护标识符
+  canonical form: 规范形式
+  superpage: 超级页
   cache coherence: 缓存一致性
   memory consistency: 内存一致性
   memory consistency model: 内存一致性模型

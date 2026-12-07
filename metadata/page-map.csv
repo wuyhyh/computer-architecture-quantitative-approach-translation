@@ -736,14 +736,14 @@ physical_page,printed_page,part,unit,characters,blank
 735,B-12,B,B.1,2383,False
 736,B-13,B,B.1,1857,False
 737,B-14,B,B.1,3344,False
-738,B-15,B,B.2,2305,False
+738,B-15,B,B.1|B.2,2305,False
 739,B-16,B,B.2,2380,False
 740,B-17,B,B.2,2007,False
 741,B-18,B,B.2,1918,False
 742,B-19,B,B.2,2630,False
 743,B-20,B,B.2,1776,False
 744,B-21,B,B.2,2416,False
-745,B-22,B,B.3,1177,False
+745,B-22,B,B.2|B.3,1177,False
 746,B-23,B,B.3,2714,False
 747,B-24,B,B.3,3109,False
 748,B-25,B,B.3,668,False
@@ -762,7 +762,7 @@ physical_page,printed_page,part,unit,characters,blank
 761,B-38,B,B.3,2007,False
 762,B-39,B,B.3,2974,False
 763,B-40,B,B.3,1153,False
-764,B-41,B,B.4,1983,False
+764,B-41,B,B.3|B.4,1983,False
 765,B-42,B,B.4,2103,False
 766,B-43,B,B.4,2220,False
 767,B-44,B,B.4,1414,False
@@ -771,7 +771,7 @@ physical_page,printed_page,part,unit,characters,blank
 770,B-47,B,B.4,2084,False
 771,B-48,B,B.4,2920,False
 772,B-49,B,B.4,1477,False
-773,B-50,B,B.5,2862,False
+773,B-50,B,B.4|B.5,2862,False
 774,B-51,B,B.5,3042,False
 775,B-52,B,B.5,2931,False
 776,B-53,B,B.5,2083,False
@@ -779,9 +779,9 @@ physical_page,printed_page,part,unit,characters,blank
 778,B-55,B,B.5,3073,False
 779,B-56,B,B.5,1947,False
 780,B-57,B,B.5,2696,False
-781,B-58,B,B.6,1725,False
+781,B-58,B,B.5|B.6,1725,False
 782,B-59,B,B.6,2339,False
-783,B-60,B,B.7|B.8,2336,False
+783,B-60,B,B.6|B.7|B.8,2336,False
 784,B-61,B,B.8,2983,False
 785,B-62,B,B.8,1316,False
 786,B-63,B,B.8,2388,False

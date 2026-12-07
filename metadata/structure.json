@@ -1153,7 +1153,7 @@
       "parent": "B",
       "title": "Introduction",
       "start": 725,
-      "end": 737
+      "end": 738
     },
     {
       "id": "B.2",
@@ -1161,7 +1161,7 @@
       "parent": "B",
       "title": "Cache Performance",
       "start": 738,
-      "end": 744
+      "end": 745
     },
     {
       "id": "B.3",
@@ -1169,7 +1169,7 @@
       "parent": "B",
       "title": "Six Basic Cache Optimizations",
       "start": 745,
-      "end": 763
+      "end": 764
     },
     {
       "id": "B.4",
@@ -1177,7 +1177,7 @@
       "parent": "B",
       "title": "Virtual Memory",
       "start": 764,
-      "end": 772
+      "end": 773
     },
     {
       "id": "B.5",
@@ -1185,7 +1185,7 @@
       "parent": "B",
       "title": "Protection and Examples of Virtual Memory",
       "start": 773,
-      "end": 780
+      "end": 781
     },
     {
       "id": "B.6",
@@ -1193,7 +1193,7 @@
       "parent": "B",
       "title": "Fallacies and Pitfalls",
       "start": 781,
-      "end": 782
+      "end": 783
     },
     {
       "id": "B.7",

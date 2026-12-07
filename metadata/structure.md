@@ -161,12 +161,12 @@
 | A.11 | Concluding Remarks | 713–714；714 页在 A.12 标题前结束 | A-46 |
 | A.12 | Historical Perspective and References | 714–722 | A-47 |
 | B.open | Review of Memory Hierarchy — opening and contents | 723–724 | 无 |
-| B.1 | Introduction | 725–737 | B-2 |
-| B.2 | Cache Performance | 738–744 | B-15 |
-| B.3 | Six Basic Cache Optimizations | 745–763 | B-22 |
-| B.4 | Virtual Memory | 764–772 | B-41 |
-| B.5 | Protection and Examples of Virtual Memory | 773–780 | B-50 |
-| B.6 | Fallacies and Pitfalls | 781–782 | B-58 |
+| B.1 | Introduction | 725–738 | B-2 |
+| B.2 | Cache Performance | 738–745 | B-15 |
+| B.3 | Six Basic Cache Optimizations | 745–764 | B-22 |
+| B.4 | Virtual Memory | 764–773 | B-41 |
+| B.5 | Protection and Examples of Virtual Memory | 773–781 | B-50 |
+| B.6 | Fallacies and Pitfalls | 781–783 | B-58 |
 | B.7 | Concluding Remarks | 783–783 | B-60 |
 | B.8 | Historical Perspective and References | 783–792 | B-60 |
 | C.open | Pipelining: Basic and Intermediate Concepts — opening and contents | 793–794 | 无 |
